@@ -2,6 +2,6 @@
 Here is where we'll collaborate on our final project. 
 
 Team Members:
-Catiana Benoit
-Amber Rivera
-Adriann Caprice
+Catiana Benoit,
+Amber Rivera,
+Adriann Caprice.
