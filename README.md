@@ -2,7 +2,7 @@
 Team Members:
 Catiana Benoit,
 Amber Rivera,
-Adriann Caprice.
+Adriann Caprice
 
 
 Research Question: 
