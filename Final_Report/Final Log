@@ -518,7 +518,7 @@ NOTE: The SAS System stopped processing this step because of errors.
 294! outside of the organization. These gaps can create measurement bias by underestimating
 294!  screening rates or making disparities appear more significant than they really are.
 294! The dataset only reflects documented care and does not tell the full story of
-294! patient’s care. One of the biggest concerns is imaging performed outside of the
+294! patientÂ’s care. One of the biggest concerns is imaging performed outside of the
 294! organization. A patient who receives a mammogram outside of the organization may
 294! appear overdue if that screening is not documented in the EHR.  Missing prior
 294! mammograms could make screening rates appear lower than they actually are. This makes
@@ -600,7 +600,7 @@ NOTE: The quoted string currently being processed has become more than 2000 char
 317  ^{style [fontweight=bold fontsize=14pt] Executive Recommendation}
 318  Microsoft Copilot
 319  Microsoft Copilot was selected among all members to assist with generating the AI
-319! Executive Recommendation because it provided an efficient way to synthesize our team’s
+319! Executive Recommendation because it provided an efficient way to synthesize our teamÂ’s
 319!  analysis, the required reading, EHR-data quality concerns, and project requirements
 319! into a concise recommendation appropriate for organizational leadership. Copilot
 319! performed well summarizing the key findings from the breast cancer screening analysis,
@@ -608,10 +608,10 @@ NOTE: The quoted string currently being processed has become more than 2000 char
 319! appointments, and appointment reminders. It also highlighted the importance of rural
 319! disparities, which was consistent with the required Sprague et al. literature.
 319! However, Copilot was used to support organization and communication rather than
-319! completely replace our group’s analysis or interpretation of the data. The
+319! completely replace our groupÂ’s analysis or interpretation of the data. The
 319! AI-generated response required verification and revision. It originally referenced a
 319! Harvard EHR case study although I provided the Sprague et al. peer reviewed journal in
-319!  the original prompt. This was due to the project’s instructions referencing a Harvard
+319!  the original prompt. This was due to the projectÂ’s instructions referencing a Harvard
 319!  EHR study. Copilot does not have the actual dataset so it was not able to determine
 319! the magnitude or statistical significance of our findings. Overall, Copilot produced a
 319!  clear, leadership-appropriate framework, but human review was still necessary to
@@ -1133,7 +1133,7 @@ NOTE: The SAS System stopped processing this step because of errors.
 623! outside of the organization. These gaps can create measurement bias by underestimating
 623!  screening rates or making disparities appear more significant than they really are.
 623! The dataset only reflects documented care and does not tell the full story of
-623! patient’s care. One of the biggest concerns is imaging performed outside of the
+623! patientÂ’s care. One of the biggest concerns is imaging performed outside of the
 623! organization. A patient who receives a mammogram outside of the organization may
 623! appear overdue if that screening is not documented in the EHR.  Missing prior
 623! mammograms could make screening rates appear lower than they actually are. This makes
@@ -1215,7 +1215,7 @@ NOTE: The quoted string currently being processed has become more than 2000 char
 646  ^{style [fontweight=bold fontsize=14pt] Executive Recommendation}
 647  Microsoft Copilot
 648  Microsoft Copilot was selected among all members to assist with generating the AI
-648! Executive Recommendation because it provided an efficient way to synthesize our team’s
+648! Executive Recommendation because it provided an efficient way to synthesize our teamÂ’s
 648!  analysis, the required reading, EHR-data quality concerns, and project requirements
 648! into a concise recommendation appropriate for organizational leadership. Copilot
 648! performed well summarizing the key findings from the breast cancer screening analysis,
@@ -1223,10 +1223,10 @@ NOTE: The quoted string currently being processed has become more than 2000 char
 648! appointments, and appointment reminders. It also highlighted the importance of rural
 648! disparities, which was consistent with the required Sprague et al. literature.
 648! However, Copilot was used to support organization and communication rather than
-648! completely replace our group’s analysis or interpretation of the data. The
+648! completely replace our groupÂ’s analysis or interpretation of the data. The
 648! AI-generated response required verification and revision. It originally referenced a
 648! Harvard EHR case study although I provided the Sprague et al. peer reviewed journal in
-648!  the original prompt. This was due to the project’s instructions referencing a Harvard
+648!  the original prompt. This was due to the projectÂ’s instructions referencing a Harvard
 648!  EHR study. Copilot does not have the actual dataset so it was not able to determine
 648! the magnitude or statistical significance of our findings. Overall, Copilot produced a
 648!  clear, leadership-appropriate framework, but human review was still necessary to
@@ -1744,7 +1744,7 @@ NOTE: The SAS System stopped processing this step because of errors.
 950! outside of the organization. These gaps can create measurement bias by underestimating
 950!  screening rates or making disparities appear more significant than they really are.
 950! The dataset only reflects documented care and does not tell the full story of
-950! patient’s care. One of the biggest concerns is imaging performed outside of the
+950! patientÂ’s care. One of the biggest concerns is imaging performed outside of the
 950! organization. A patient who receives a mammogram outside of the organization may
 950! appear overdue if that screening is not documented in the EHR.  Missing prior
 950! mammograms could make screening rates appear lower than they actually are. This makes
@@ -1826,7 +1826,7 @@ NOTE: The quoted string currently being processed has become more than 2000 char
 973  ^{style [fontweight=bold fontsize=14pt] Executive Recommendation}
 974  Microsoft Copilot
 975  Microsoft Copilot was selected among all members to assist with generating the AI
-975! Executive Recommendation because it provided an efficient way to synthesize our team’s
+975! Executive Recommendation because it provided an efficient way to synthesize our teamÂ’s
 975!  analysis, the required reading, EHR-data quality concerns, and project requirements
 975! into a concise recommendation appropriate for organizational leadership. Copilot
 975! performed well summarizing the key findings from the breast cancer screening analysis,
@@ -1834,10 +1834,10 @@ NOTE: The quoted string currently being processed has become more than 2000 char
 975! appointments, and appointment reminders. It also highlighted the importance of rural
 975! disparities, which was consistent with the required Sprague et al. literature.
 975! However, Copilot was used to support organization and communication rather than
-975! completely replace our group’s analysis or interpretation of the data. The
+975! completely replace our groupÂ’s analysis or interpretation of the data. The
 975! AI-generated response required verification and revision. It originally referenced a
 975! Harvard EHR case study although I provided the Sprague et al. peer reviewed journal in
-975!  the original prompt. This was due to the project’s instructions referencing a Harvard
+975!  the original prompt. This was due to the projectÂ’s instructions referencing a Harvard
 975!  EHR study. Copilot does not have the actual dataset so it was not able to determine
 975! the magnitude or statistical significance of our findings. Overall, Copilot produced a
 975!  clear, leadership-appropriate framework, but human review was still necessary to
