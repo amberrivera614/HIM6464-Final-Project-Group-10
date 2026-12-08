@@ -13,6 +13,9 @@ Project Description: This project evaluates breast cancer screening performance 
 
 Repository Structure: 
 data/ - Contains dataset and data dictionary
+
 code/ - contains SAS programs
+
 output/ - contains HTML reports, Graphs, Tables, SAS log
-final_report/ - Final Report, Presentation, AI Appendix
+
+final_report/ - HTML, .SAS, Output, Log, Copilot Transcript
