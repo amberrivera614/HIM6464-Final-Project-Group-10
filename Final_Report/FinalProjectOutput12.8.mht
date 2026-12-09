@@ -1,0 +1,3697 @@
+From: "Saved by Internet Explorer 11"
+Subject: SAS Output
+Date: Wed, 9 Dec 2026 04:15:45 -0000
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----=_NextPart_000_0000_01DD8793.F65DD630"
+X-MimeOLE: Produced By Microsoft MimeOLE
+
+This is a multi-part message in MIME format.
+
+------=_NextPart_000_0000_01DD8793.F65DD630
+Content-Type: text/html;
+	charset="Windows-1252"
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file://C:\Users\am736446\Downloads\Final_Project.html
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML><HEAD><META content=3D"IE=3D5.0000" =
+http-equiv=3D"X-UA-Compatible">
+<TITLE>SAS Output</TITLE>
+<META name=3DGENERATOR content=3D"MSHTML 11.00.10570.1001">
+<META content=3D"text/html; charset=3Dwindows-1252" =
+http-equiv=3DContent-type>
+<STYLE type=3Dtext/css>.accessiblecaption {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.activelink {
+	COLOR: #800080
+}
+.aftercaption {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; PADDING-TOP: 4pt; =
+BORDER-SPACING: 0px; BACKGROUND-COLOR: #fafbfe
+}
+.batch {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 1px solid; FONT-FAMILY: 'SAS =
+Monospace', 'Courier New', Courier, monospace; BORDER-RIGHT: #c1c1c1 1px =
+solid; BORDER-COLLAPSE: separate; BORDER-BOTTOM: #c1c1c1 1px solid; =
+FONT-WEIGHT: normal; COLOR: #000000; PADDING-BOTTOM: 7px; FONT-STYLE: =
+normal; PADDING-TOP: 7px; PADDING-LEFT: 7px; BORDER-SPACING: 1px; =
+BORDER-LEFT: #c1c1c1 1px solid; PADDING-RIGHT: 7px; BACKGROUND-COLOR: =
+#fafbfe
+}
+.beforecaption {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-SPACING: =
+0px; BACKGROUND-COLOR: #fafbfe
+}
+.body {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; MARGIN-LEFT: =
+8px; BACKGROUND-COLOR: #fafbfe; MARGIN-RIGHT: 8px
+}
+.bodydate {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+WIDTH: 100%; VERTICAL-ALIGN: top; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; TEXT-ALIGN: right; BORDER-SPACING: 0px; =
+BACKGROUND-COLOR: #fafbfe
+}
+.bycontentfolder {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany =
+AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: =
+normal; MARGIN-LEFT: 6pt
+}
+.byline {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-SPACING: =
+0px; BACKGROUND-COLOR: #fafbfe
+}
+.bylinecontainer {
+	FONT-SIZE: x-small; BORDER-TOP: #000000 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #000000 0px solid; WIDTH: =
+100%; BORDER-BOTTOM: #000000 0px solid; FONT-WEIGHT: normal; COLOR: =
+#000000; FONT-STYLE: normal; BORDER-SPACING: 1px; BORDER-LEFT: #000000 =
+0px solid; BACKGROUND-COLOR: #fafbfe
+}
+.caption {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-SPACING: =
+0px; BACKGROUND-COLOR: #fafbfe
+}
+.cell {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.container {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.contentfolder {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany =
+AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: =
+normal; MARGIN-LEFT: 6pt
+}
+.contentitem {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany =
+AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: =
+normal; MARGIN-LEFT: 6pt
+}
+.contentproclabel {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.contentprocname {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.contents {
+	LIST-STYLE-TYPE: decimal; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; MARGIN-LEFT: 8px; BACKGROUND-COLOR: #fafbfe; =
+MARGIN-RIGHT: 8px
+}
+.contentsdate {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+WIDTH: 100%; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.contenttitle {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: italic; BACKGROUND-COLOR: =
+#fafbfe
+}
+.continued {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+WIDTH: 100%; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; =
+BORDER-SPACING: 0px; BACKGROUND-COLOR: #fafbfe
+}
+.data {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; =
+BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; FONT-STYLE: =
+normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: #ffffff
+}
+.dataemphasis {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; =
+BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; FONT-STYLE: =
+normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: #ffffff
+}
+.dataemphasisfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: =
+'Courier New', Courier, monospace; BORDER-RIGHT: #c1c1c1 1px solid; =
+BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; FONT-STYLE: =
+italic; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: #ffffff
+}
+.dataempty {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; =
+BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; FONT-STYLE: =
+normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: #ffffff
+}
+.datafixed {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: =
+'Courier New', Courier; BORDER-RIGHT: #c1c1c1 1px solid; BORDER-BOTTOM: =
+#c1c1c1 1px solid; FONT-WEIGHT: normal; FONT-STYLE: normal; BORDER-LEFT: =
+#c1c1c1 0px solid; BACKGROUND-COLOR: #ffffff
+}
+.datastrong {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; =
+BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: bold; COLOR: #000000; =
+FONT-STYLE: normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: =
+#ffffff
+}
+.datastrongfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: =
+'Courier New', Courier, monospace; BORDER-RIGHT: #c1c1c1 1px solid; =
+BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: bold; COLOR: #000000; =
+FONT-STYLE: normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: =
+#ffffff
+}
+.date {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+WIDTH: 100%; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.document {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+A:link {
+	COLOR: #0000ff
+}
+A:visited {
+	COLOR: #800080
+}
+A:active {
+	COLOR: #800080
+}
+.errorbanner {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.errorcontent {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.errorcontentfixed {
+	FONT-SIZE: x-small; FONT-FAMILY: 'Courier New', Courier; FONT-WEIGHT: =
+normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.extendedpage {
+	FONT-SIZE: x-small; BORDER-TOP: #000000 1pt solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #000000 1pt solid; =
+BORDER-BOTTOM: #000000 1pt solid; FONT-WEIGHT: normal; COLOR: #112277; =
+FONT-STYLE: italic; TEXT-ALIGN: center; BORDER-LEFT: #000000 1pt solid; =
+BACKGROUND-COLOR: #fafbfe
+}
+.fatalbanner {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.fatalcontent {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.fatalcontentfixed {
+	FONT-SIZE: x-small; FONT-FAMILY: 'Courier New', Courier; FONT-WEIGHT: =
+normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.folderaction {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany =
+AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: =
+normal; MARGIN-LEFT: 6pt
+}
+.footer {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.footeremphasis {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; =
+FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.footeremphasisfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: =
+'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; =
+FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.footerempty {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.footerfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: =
+'Courier New', Courier; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: =
+#b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: =
+normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.footerstrong {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.footerstrongfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: =
+'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.frame {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.graph {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 1px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; =
+BORDER-COLLAPSE: separate; BORDER-BOTTOM: #c1c1c1 1px solid; =
+FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BORDER-SPACING: =
+1px; BORDER-LEFT: #c1c1c1 1px solid; BACKGROUND-COLOR: #fafbfe
+}
+.header {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.headeremphasis {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#d8dbd3
+}
+.headeremphasisfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: =
+'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#d8dbd3
+}
+.headerempty {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.headerfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: =
+'Courier New', Courier; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: =
+#b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: =
+normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.headersandfooters {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#edf2f9
+}
+.headerstrong {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #000000; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#d8dbd3
+}
+.headerstrongfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: =
+'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #000000; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#d8dbd3
+}
+.heading1 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.heading2 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.heading3 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.heading4 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.heading5 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.heading6 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.index {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.indexaction {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany =
+AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: =
+normal; MARGIN-LEFT: 6pt
+}
+.indexitem {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany =
+AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: =
+normal; MARGIN-LEFT: 6pt
+}
+.indexprocname {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.indextitle {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: italic; BACKGROUND-COLOR: =
+#fafbfe
+}
+.layoutcontainer {
+	BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 30px; BORDER-LEFT: =
+#000000 0px solid
+}
+.layoutregion {
+	BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 30px; BORDER-LEFT: =
+#000000 0px solid
+}
+.linecontent {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; =
+BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: =
+#fafbfe
+}
+.link {
+	COLOR: #0000ff
+}
+.list {
+	LIST-STYLE-TYPE: disc; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany =
+AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: =
+normal; BACKGROUND-COLOR: #fafbfe
+}
+.list10 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list2 {
+	LIST-STYLE-TYPE: circle; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list3 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list4 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list5 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list6 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list7 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list8 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list9 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem {
+	LIST-STYLE-TYPE: disc; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany =
+AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: =
+normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem10 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem2 {
+	LIST-STYLE-TYPE: circle; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem3 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem4 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem5 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem6 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem7 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem8 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem9 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.note {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.notebanner {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.notecontent {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.notecontentfixed {
+	FONT-SIZE: x-small; FONT-FAMILY: 'Courier New', Courier; FONT-WEIGHT: =
+normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.output {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 1px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; =
+BORDER-COLLAPSE: separate; BORDER-BOTTOM: #c1c1c1 1px solid; =
+FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BORDER-SPACING: =
+1px; BORDER-LEFT: #c1c1c1 1px solid; BACKGROUND-COLOR: #fafbfe
+}
+.pageno {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+VERTICAL-ALIGN: top; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: =
+normal; TEXT-ALIGN: right; BORDER-SPACING: 0px; BACKGROUND-COLOR: =
+#fafbfe
+}
+.pages {
+	LIST-STYLE-TYPE: decimal; FONT-SIZE: x-small; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; =
+FONT-STYLE: normal; MARGIN-LEFT: 8px; BACKGROUND-COLOR: #fafbfe; =
+MARGIN-RIGHT: 8px
+}
+.pagesdate {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+WIDTH: 100%; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.pagesitem {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany =
+AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: =
+normal; MARGIN-LEFT: 6pt
+}
+.pagesproclabel {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.pagesprocname {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.pagestitle {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: italic; BACKGROUND-COLOR: =
+#fafbfe
+}
+.paragraph {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.parskip {
+	FONT-SIZE: x-small; BORDER-TOP: #000000 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; FONT-WEIGHT: bold; FONT-STYLE: normal; =
+BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid
+}
+.prepage {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; TEXT-ALIGN: =
+left; BACKGROUND-COLOR: #fafbfe
+}
+.proctitle {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.proctitlefixed {
+	FONT-SIZE: x-small; FONT-FAMILY: 'Courier New', Courier, monospace; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.rowfooter {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.rowfooteremphasis {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; =
+FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.rowfooteremphasisfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: =
+'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; =
+FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.rowfooterempty {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.rowfooterfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: =
+'Courier New', Courier; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: =
+#b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: =
+normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowfooterstrong {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.rowfooterstrongfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: =
+'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.rowheader {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.rowheaderemphasis {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; =
+FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.rowheaderemphasisfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: =
+'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; =
+FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.rowheaderempty {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.rowheaderfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: =
+'Courier New', Courier; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: =
+#b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: =
+normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowheaderstrong {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.rowheaderstrongfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: =
+'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; =
+BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; =
+FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: =
+#edf2f9
+}
+.systemfooter {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter10 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter2 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter3 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter4 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter5 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter6 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter7 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter8 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter9 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.systemtitle {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.systemtitle10 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.systemtitle2 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.systemtitle3 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.systemtitle4 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.systemtitle5 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.systemtitle6 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.systemtitle7 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.systemtitle8 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.systemtitle9 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.systitleandfootercontainer {
+	FONT-SIZE: x-small; BORDER-TOP: #000000 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #000000 0px solid; WIDTH: =
+100%; BORDER-BOTTOM: #000000 0px solid; FONT-WEIGHT: normal; COLOR: =
+#000000; FONT-STYLE: normal; BORDER-SPACING: 1px; BORDER-LEFT: #000000 =
+0px solid; BACKGROUND-COLOR: #fafbfe
+}
+.table {
+	BORDER-TOP: #c1c1c1 1px solid; BORDER-RIGHT: #c1c1c1 0px solid; =
+BORDER-COLLAPSE: collapse; BORDER-BOTTOM: #c1c1c1 0px solid; =
+BORDER-SPACING: 0px; BORDER-LEFT: #c1c1c1 1px solid
+}
+.top_stacked_value {
+	BORDER-TOP: 0px; BORDER-RIGHT: 0px; BORDER-BOTTOM: 0px; PADDING-BOTTOM: =
+1px; BORDER-LEFT: 0px
+}
+.middle_stacked_value {
+	BORDER-TOP: 0px; BORDER-RIGHT: 0px; BORDER-BOTTOM: 0px; PADDING-BOTTOM: =
+1px; PADDING-TOP: 1px; BORDER-LEFT: 0px
+}
+.bottom_stacked_value {
+	BORDER-TOP: 0px; BORDER-RIGHT: 0px; BORDER-BOTTOM: 0px; PADDING-TOP: =
+1px; BORDER-LEFT: 0px
+}
+.titleandnotecontainer {
+	FONT-SIZE: x-small; BORDER-TOP: #000000 0px solid; FONT-FAMILY: Arial, =
+'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #000000 0px solid; WIDTH: =
+100%; BORDER-BOTTOM: #000000 0px solid; FONT-WEIGHT: normal; COLOR: =
+#000000; FONT-STYLE: normal; BORDER-SPACING: 1px; BORDER-LEFT: #000000 =
+0px solid; BACKGROUND-COLOR: #fafbfe
+}
+.titlesandfooters {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.usertext {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.visitedlink {
+	COLOR: #800080
+}
+.warnbanner {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: =
+#fafbfe
+}
+.warncontent {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; =
+FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; =
+BACKGROUND-COLOR: #fafbfe
+}
+.warncontentfixed {
+	FONT-SIZE: x-small; FONT-FAMILY: 'Courier New', Courier; FONT-WEIGHT: =
+normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.l {
+	TEXT-ALIGN: left
+}
+.c {
+	TEXT-ALIGN: center
+}
+.r {
+	TEXT-ALIGN: right
+}
+.d {
+	TEXT-ALIGN: right
+}
+.j {
+	TEXT-ALIGN: justify
+}
+.t {
+	VERTICAL-ALIGN: top
+}
+.m {
+	VERTICAL-ALIGN: middle
+}
+.b {
+	VERTICAL-ALIGN: bottom
+}
+TD {
+	VERTICAL-ALIGN: top
+}
+TH {
+	VERTICAL-ALIGN: top
+}
+.stacked_cell {
+	PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+PADDING-RIGHT: 0px
+}
+</STYLE>
+</HEAD>
+<BODY class=3Dbody><A name=3DIDX></A>
+<TABLE=20
+style=3D"BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: =
+#000000 0px solid"=20
+cellSpacing=3D0 cellPadding=3D0 rules=3Dnone width=3D"100%" =
+frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"l usertext"><SPAN class=3Dc=20
+      style=3D"FONT-SIZE: 14pt; FONT-WEIGHT: bold">Research=20
+  Question</SPAN></TD></TR></TBODY></TABLE>
+<TABLE=20
+style=3D"BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: =
+#000000 0px solid"=20
+cellSpacing=3D0 cellPadding=3D0 rules=3Dnone width=3D"100%" =
+frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"l usertext">Among patients eligible for breast cancer =
+screening=20
+      within the healthcare system (women aged 40-74 years of age), do =
+breast=20
+      cancer screening rates differ between rural and urban patients, =
+and is=20
+      receiving a screening reminder associated with being up-to-date on =
+breast=20
+      cancer screening?</TD></TR></TBODY></TABLE>
+<TABLE=20
+style=3D"BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: =
+#000000 0px solid"=20
+cellSpacing=3D0 cellPadding=3D0 rules=3Dnone width=3D"100%" =
+frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"l usertext"><SPAN class=3Dc=20
+      style=3D"FONT-SIZE: 14pt; FONT-WEIGHT: =
+bold">Hypothesis</SPAN></TD></TR></TBODY></TABLE>
+<TABLE=20
+style=3D"BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: =
+#000000 0px solid"=20
+cellSpacing=3D0 cellPadding=3D0 rules=3Dnone width=3D"100%" =
+frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"l usertext">Among patients eligibile for breast cancer=20
+      screening, breast cancer screening rates will differ between rural =
+and=20
+      urban patients. Patients who recieve a reminder will be more =
+likely to be=20
+      up-to-date on breast cancer screening than patients who do not =
+receive a=20
+      reminder.</TD></TR></TBODY></TABLE>
+<TABLE=20
+style=3D"BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: =
+#000000 0px solid"=20
+cellSpacing=3D0 cellPadding=3D0 rules=3Dnone width=3D"100%" =
+frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"l usertext"><SPAN class=3Dc=20
+      style=3D"FONT-SIZE: 14pt; FONT-WEIGHT: =
+bold">Methods</SPAN></TD></TR></TBODY></TABLE>
+<TABLE=20
+style=3D"BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: =
+#000000 0px solid"=20
+cellSpacing=3D0 cellPadding=3D0 rules=3Dnone width=3D"100%" =
+frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"l usertext">Data Preparation and Formats =
+</TD></TR></TBODY></TABLE>
+<TABLE=20
+style=3D"BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: =
+#000000 0px solid"=20
+cellSpacing=3D0 cellPadding=3D0 rules=3Dnone width=3D"100%" =
+frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"l usertext"><SPAN class=3Dc=20
+      style=3D"FONT-SIZE: 12pt; FONT-WEIGHT: bold">Table 1. Study =
+Population=20
+      Characteristics</SPAN></TD></TR></TBODY></TABLE>
+<DIV class=3Dbranch>
+<DIV>
+<DIV class=3D"c accessiblecaption">Table 1</DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Tabulate: Table 1" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c m header" scope=3Dcol>&nbsp;</TH>
+    <TH class=3D"c header" scope=3Dcol>Count</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l t rowheader" scope=3Drow>40-49</TH>
+    <TD class=3D"r b data">134</TD></TR>
+  <TR>
+    <TH class=3D"l t rowheader" scope=3Drow>50-59</TH>
+    <TD class=3D"r b data">124</TD></TR>
+  <TR>
+    <TH class=3D"l t rowheader" scope=3Drow>60-69</TH>
+    <TD class=3D"r b data">158</TD></TR>
+  <TR>
+    <TH class=3D"l t rowheader" scope=3Drow>70-74</TH>
+    <TD class=3D"r b data">84</TD></TR>
+  <TR>
+    <TH class=3D"l t rowheader" scope=3Drow>Asian </TH>
+    <TD class=3D"r b data">37</TD></TR>
+  <TR>
+    <TH class=3D"l t rowheader" scope=3Drow>Black </TH>
+    <TD class=3D"r b data">92</TD></TR>
+  <TR>
+    <TH class=3D"l t rowheader" scope=3Drow>Hispanic</TH>
+    <TD class=3D"r b data">88</TD></TR>
+  <TR>
+    <TH class=3D"l t rowheader" scope=3Drow>Other </TH>
+    <TD class=3D"r b data">16</TD></TR>
+  <TR>
+    <TH class=3D"l t rowheader" scope=3Drow>White </TH>
+    <TD class=3D"r b data">267</TD></TR>
+  <TR>
+    <TH class=3D"l t rowheader" scope=3Drow>Rural</TH>
+    <TD class=3D"r b data">170</TD></TR>
+  <TR>
+    <TH class=3D"l t rowheader" scope=3Drow>Urban</TH>
+    <TD class=3D"r b =
+data">330</TD></TR></TBODY></TABLE></DIV></DIV><BR></DIV>
+<DIV class=3Dbranch>
+<P style=3D"PAGE-BREAK-AFTER: always"><BR></P>
+<HR SIZE=3D3>
+<A name=3DIDX1></A>
+<TABLE class=3Dsystitleandfootercontainer cellSpacing=3D1 =
+cellPadding=3D1 rules=3Dnone=20
+width=3D"100%" summary=3D"Page Layout" border=3D0 frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"c systemtitle">Table 2. Factors Associated with =
+Up-To-Date=20
+      Breast Cancer Screening</TD></TR></TBODY></TABLE><BR>
+<DIV class=3D"c proctitle">The FREQ Procedure</DIV>
+<P>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE summary=3D"Page Layout">
+  <TBODY>
+  <TR>
+    <TD class=3D"c t">
+      <DIV align=3Dcenter>
+      <TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5=20
+      rules=3Dall summary=3D"Procedure Freq: Cross-Tabular Freq Table" =
+frame=3Dbox>
+        <COLGROUP>
+        <COL></COLGROUP>
+        <COLGROUP></COLGROUP>
+        <TBODY>
+        <TR>
+          <TH class=3D"l t stacked_cell header" scope=3Dcol>
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TH class=3D"l t header top_stacked_value"=20
+              scope=3Dcol>Frequency</TH></TR>
+              <TR>
+                <TH class=3D"l t header middle_stacked_value"=20
+                scope=3Dcol>Percent</TH></TR>
+              <TR>
+                <TH class=3D"l t header middle_stacked_value" =
+scope=3Dcol>Row=20
+                Pct</TH></TR>
+              <TR>
+                <TH class=3D"l t header bottom_stacked_value" =
+scope=3Dcol>Col=20
+                =
+Pct</TH></TR></TBODY></TABLE></TH></TR></TBODY></TABLE></DIV></TD>
+    <TD>
+      <DIV align=3Dcenter>
+      <TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5=20
+      rules=3Dall summary=3D"Procedure Freq: Cross-Tabular Freq Table" =
+frame=3Dbox>
+        <COLGROUP>
+        <COL></COLGROUP>
+        <COLGROUP>
+        <COL>
+        <COL>
+        <COL></COLGROUP>
+        <THEAD>
+        <TR>
+          <TH class=3D"c header" colSpan=3D4=20
+            =
+scope=3Dcolgroup>Table&nbsp;of&nbsp;Rural_Urban&nbsp;by&nbsp;Up_To_Date_S=
+creening</TH></TR>
+        <TR>
+          <TH class=3D"c b header" rowSpan=3D2=20
+          scope=3Dcol>Rural_Urban(Rural_Urban)</TH>
+          <TH class=3D"c b header" colSpan=3D3=20
+            =
+scope=3Dcolgroup>Up_To_Date_Screening(Up_To_Date_Screening)</TH></TR>
+        <TR>
+          <TH class=3D"r header" scope=3Dcol>No</TH>
+          <TH class=3D"r header" scope=3Dcol>Yes</TH>
+          <TH class=3D"r header" scope=3Dcol>Total</TH></TR></THEAD>
+        <TBODY>
+        <TR>
+          <TH class=3D"l t rowheader" scope=3Drow>Rural</TH>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">50</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">10.00</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">29.41</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">42.37</TD></TR></TBODY></TABLE></TD>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">120</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">24.00</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">70.59</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">31.41</TD></TR></TBODY></TABLE></TD>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">170</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">34.00</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">&nbsp;</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">&nbsp;</TD></TR></TBODY></TABLE></TD></TR>
+        <TR>
+          <TH class=3D"l t rowheader" scope=3Drow>Urban</TH>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">68</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">13.60</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">20.61</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">57.63</TD></TR></TBODY></TABLE></TD>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">262</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">52.40</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">79.39</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">68.59</TD></TR></TBODY></TABLE></TD>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">330</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">66.00</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">&nbsp;</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">&nbsp;</TD></TR></TBODY></TABLE></TD></TR>
+        <TR>
+          <TH class=3D"l t rowheader" scope=3Drow>Total</TH>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">118</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">23.60</TD></TR></TBODY></TABLE></TD>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">382</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">76.40</TD></TR></TBODY></TABLE></TD>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">500</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">100.00</TD></TR></TBODY></TABLE></TD></TR></TBODY><=
+/TABLE></DIV></TD></TR></TBODY></TABLE></DIV></DIV><BR><BR>
+<P>
+<DIV align=3Dcenter>
+<TABLE class=3Dproctitle>
+  <TBODY>
+  <TR>
+    <TD class=3D"c proctitle">Statistics for Table of Rural_Urban by=20
+      Up_To_Date_Screening</TD></TR></TBODY></TABLE></DIV>
+<P><A name=3DIDX2></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Freq: Chi-Square Tests" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Statistic</TH>
+    <TH class=3D"r b header" scope=3Dcol>DF</TH>
+    <TH class=3D"r b header" scope=3Dcol>Value</TH>
+    <TH class=3D"r b header" scope=3Dcol>Prob</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Chi-Square</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">4.8252</TD>
+    <TD class=3D"r data">0.0280</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Likelihood Ratio =
+Chi-Square</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">4.7184</TD>
+    <TD class=3D"r data">0.0298</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Continuity Adj. =
+Chi-Square</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">4.3492</TD>
+    <TD class=3D"r data">0.0370</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Mantel-Haenszel =
+Chi-Square</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">4.8156</TD>
+    <TD class=3D"r data">0.0282</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Phi Coefficient</TH>
+    <TD class=3D"r data">&nbsp;</TD>
+    <TD class=3D"r data">0.0982</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Contingency Coefficient</TH>
+    <TD class=3D"r data">&nbsp;</TD>
+    <TD class=3D"r data">0.0978</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Cramer's V</TH>
+    <TD class=3D"r data">&nbsp;</TD>
+    <TD class=3D"r data">0.0982</TD>
+    <TD class=3D"r =
+data">&nbsp;</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX3></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Freq: Fisher's Exact Test" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D2 scope=3Dcolgroup>Fisher's Exact =
+
+  Test</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Cell (1,1) Frequency (F)</TH>
+    <TD class=3D"r data">50</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Left-sided Pr &lt;=3D F</TH>
+    <TD class=3D"r data">0.9889</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Right-sided Pr &gt;=3D F</TH>
+    <TD class=3D"r data">0.0193</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Table Probability (P)</TH>
+    <TD class=3D"r data">0.0082</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Two-sided Pr &lt;=3D P</TH>
+    <TD class=3D"r =
+data">0.0344</TD></TR></TBODY></TABLE></DIV></DIV><BR><BR>
+<P>
+<DIV align=3Dcenter>
+<TABLE class=3Dproctitle>
+  <TBODY>
+  <TR>
+    <TD class=3D"c proctitle">Sample Size =3D =
+500</TD></TR></TBODY></TABLE></DIV>
+<P><A name=3DIDX4></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE summary=3D"Page Layout">
+  <TBODY>
+  <TR>
+    <TD class=3D"c t">
+      <DIV align=3Dcenter>
+      <TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5=20
+      rules=3Dall summary=3D"Procedure Freq: Cross-Tabular Freq Table" =
+frame=3Dbox>
+        <COLGROUP>
+        <COL></COLGROUP>
+        <COLGROUP></COLGROUP>
+        <TBODY>
+        <TR>
+          <TH class=3D"l t stacked_cell header" scope=3Dcol>
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TH class=3D"l t header top_stacked_value"=20
+              scope=3Dcol>Frequency</TH></TR>
+              <TR>
+                <TH class=3D"l t header middle_stacked_value"=20
+                scope=3Dcol>Percent</TH></TR>
+              <TR>
+                <TH class=3D"l t header middle_stacked_value" =
+scope=3Dcol>Row=20
+                Pct</TH></TR>
+              <TR>
+                <TH class=3D"l t header bottom_stacked_value" =
+scope=3Dcol>Col=20
+                =
+Pct</TH></TR></TBODY></TABLE></TH></TR></TBODY></TABLE></DIV></TD>
+    <TD>
+      <DIV align=3Dcenter>
+      <TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5=20
+      rules=3Dall summary=3D"Procedure Freq: Cross-Tabular Freq Table" =
+frame=3Dbox>
+        <COLGROUP>
+        <COL></COLGROUP>
+        <COLGROUP>
+        <COL>
+        <COL>
+        <COL></COLGROUP>
+        <THEAD>
+        <TR>
+          <TH class=3D"c header" colSpan=3D4=20
+            =
+scope=3Dcolgroup>Table&nbsp;of&nbsp;Missed_Screening_Opportunity&nbsp;by&=
+nbsp;Up_To_Date_Screening</TH></TR>
+        <TR>
+          <TH class=3D"c b header" rowSpan=3D2=20
+            =
+scope=3Dcol>Missed_Screening_Opportunity(Missed_Screening_Opportunity)</T=
+H>
+          <TH class=3D"c b header" colSpan=3D3=20
+            =
+scope=3Dcolgroup>Up_To_Date_Screening(Up_To_Date_Screening)</TH></TR>
+        <TR>
+          <TH class=3D"r header" scope=3Dcol>No</TH>
+          <TH class=3D"r header" scope=3Dcol>Yes</TH>
+          <TH class=3D"r header" scope=3Dcol>Total</TH></TR></THEAD>
+        <TBODY>
+        <TR>
+          <TH class=3D"l t rowheader" scope=3Drow>No </TH>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">0</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">0.00</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">0.00</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">0.00</TD></TR></TBODY></TABLE></TD>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">382</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">76.40</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">100.00</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">100.00</TD></TR></TBODY></TABLE></TD>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">382</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">76.40</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">&nbsp;</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">&nbsp;</TD></TR></TBODY></TABLE></TD></TR>
+        <TR>
+          <TH class=3D"l t rowheader" scope=3Drow>Yes </TH>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">118</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">23.60</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">100.00</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">100.00</TD></TR></TBODY></TABLE></TD>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">0</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">0.00</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">0.00</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">0.00</TD></TR></TBODY></TABLE></TD>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">118</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">23.60</TD></TR>
+              <TR>
+                <TD class=3D"r t data =
+middle_stacked_value">&nbsp;</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">&nbsp;</TD></TR></TBODY></TABLE></TD></TR>
+        <TR>
+          <TH class=3D"l t rowheader" scope=3Drow>Total</TH>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">118</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">23.60</TD></TR></TBODY></TABLE></TD>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">382</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">76.40</TD></TR></TBODY></TABLE></TD>
+          <TD class=3D"r t stacked_cell data">
+            <TABLE cellSpacing=3D0 cellPadding=3D5 width=3D"100%" =
+border=3D0>
+              <TBODY>
+              <TR>
+                <TD class=3D"r t data top_stacked_value">500</TD></TR>
+              <TR>
+                <TD=20
+            class=3D"r t data =
+bottom_stacked_value">100.00</TD></TR></TBODY></TABLE></TD></TR></TBODY><=
+/TABLE></DIV></TD></TR></TBODY></TABLE></DIV></DIV><BR><BR>
+<P>
+<DIV align=3Dcenter>
+<TABLE class=3Dproctitle>
+  <TBODY>
+  <TR>
+    <TD class=3D"c proctitle">Statistics for Table of=20
+      Missed_Screening_Opportunity by=20
+Up_To_Date_Screening</TD></TR></TBODY></TABLE></DIV>
+<P><A name=3DIDX5></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Freq: Chi-Square Tests" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Statistic</TH>
+    <TH class=3D"r b header" scope=3Dcol>DF</TH>
+    <TH class=3D"r b header" scope=3Dcol>Value</TH>
+    <TH class=3D"r b header" scope=3Dcol>Prob</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Chi-Square</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">500.0000</TD>
+    <TD class=3D"r data">&lt;.0001</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Likelihood Ratio =
+Chi-Square</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">546.4252</TD>
+    <TD class=3D"r data">&lt;.0001</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Continuity Adj. =
+Chi-Square</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">494.4692</TD>
+    <TD class=3D"r data">&lt;.0001</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Mantel-Haenszel =
+Chi-Square</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">499.0000</TD>
+    <TD class=3D"r data">&lt;.0001</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Phi Coefficient</TH>
+    <TD class=3D"r data">&nbsp;</TD>
+    <TD class=3D"r data" noWrap>-1.0000</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Contingency Coefficient</TH>
+    <TD class=3D"r data">&nbsp;</TD>
+    <TD class=3D"r data">0.7071</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Cramer's V</TH>
+    <TD class=3D"r data">&nbsp;</TD>
+    <TD class=3D"r data" noWrap>-1.0000</TD>
+    <TD class=3D"r =
+data">&nbsp;</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX6></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Freq: Fisher's Exact Test" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D2 scope=3Dcolgroup>Fisher's Exact =
+
+  Test</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Cell (1,1) Frequency (F)</TH>
+    <TD class=3D"r data">0</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Left-sided Pr &lt;=3D F</TH>
+    <TD class=3D"r data">&lt;.0001</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Right-sided Pr &gt;=3D F</TH>
+    <TD class=3D"r data">1.0000</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Table Probability (P)</TH>
+    <TD class=3D"r data">&lt;.0001</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Two-sided Pr &lt;=3D P</TH>
+    <TD class=3D"r =
+data">&lt;.0001</TD></TR></TBODY></TABLE></DIV></DIV><BR><BR>
+<P>
+<DIV align=3Dcenter>
+<TABLE class=3Dproctitle>
+  <TBODY>
+  <TR>
+    <TD class=3D"c proctitle">Sample Size =3D =
+500</TD></TR></TBODY></TABLE></DIV>
+<P></P></DIV>
+<DIV class=3Dbranch>
+<P style=3D"PAGE-BREAK-AFTER: always"><BR></P>
+<HR SIZE=3D3>
+<A name=3DIDX7></A>
+<DIV>
+<DIV class=3Dc><IMG class=3Dc style=3D"HEIGHT: 480px; WIDTH: 640px" =
+border=3D0=20
+alt=3D"The SGPlot Procedure"=20
+src=3D"file:///C:/Users/am736446/Downloads/SGPlot6.png"> =
+</DIV></DIV><BR></DIV>
+<DIV class=3Dbranch>
+<P style=3D"PAGE-BREAK-AFTER: always"><BR></P>
+<HR SIZE=3D3>
+<A name=3DIDX8></A>
+<DIV>
+<DIV class=3Dc><IMG class=3Dc style=3D"HEIGHT: 480px; WIDTH: 640px" =
+border=3D0=20
+alt=3D"The SGPlot Procedure"=20
+src=3D"file:///C:/Users/am736446/Downloads/SGPlot7.png"> =
+</DIV></DIV><BR></DIV>
+<DIV class=3Dbranch>
+<P style=3D"PAGE-BREAK-AFTER: always"><BR></P>
+<HR SIZE=3D3>
+<A name=3DIDX9></A>
+<TABLE class=3Dsystitleandfootercontainer cellSpacing=3D1 =
+cellPadding=3D1 rules=3Dnone=20
+width=3D"100%" summary=3D"Page Layout" border=3D0 frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"c systemtitle">Frequency of Rural and Urban=20
+  Patients</TD></TR></TBODY></TABLE><BR>
+<DIV class=3D"c proctitle">The FREQ Procedure</DIV>
+<P>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Freq: One-Way Frequencies" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"r b header" scope=3Dcol>Rural_Urban2</TH>
+    <TH class=3D"r b header" scope=3Dcol>Frequency</TH>
+    <TH class=3D"r b header" scope=3Dcol>Percent</TH>
+    <TH class=3D"r b header" scope=3Dcol>Cumulative<BR>Frequency</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Cumulative<BR>Percent</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>0</TH>
+    <TD class=3D"r data">330</TD>
+    <TD class=3D"r data">66.00</TD>
+    <TD class=3D"r data">330</TD>
+    <TD class=3D"r data">66.00</TD></TR>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">170</TD>
+    <TD class=3D"r data">34.00</TD>
+    <TD class=3D"r data">500</TD>
+    <TD class=3D"r =
+data">100.00</TD></TR></TBODY></TABLE></DIV></DIV><BR></DIV>
+<DIV class=3Dbranch>
+<P style=3D"PAGE-BREAK-AFTER: always"><BR></P>
+<HR SIZE=3D3>
+<A name=3DIDX10></A>
+<TABLE class=3Dsystitleandfootercontainer cellSpacing=3D1 =
+cellPadding=3D1 rules=3Dnone=20
+width=3D"100%" summary=3D"Page Layout" border=3D0 frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"c systemtitle">Frequency of Breast Cancer=20
+  Screening</TD></TR></TBODY></TABLE><BR>
+<DIV class=3D"c proctitle">The FREQ Procedure</DIV>
+<P>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Freq: One-Way Frequencies" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"r b header" scope=3Dcol>Up_To_Date_Screening2</TH>
+    <TH class=3D"r b header" scope=3Dcol>Frequency</TH>
+    <TH class=3D"r b header" scope=3Dcol>Percent</TH>
+    <TH class=3D"r b header" scope=3Dcol>Cumulative<BR>Frequency</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Cumulative<BR>Percent</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>0</TH>
+    <TD class=3D"r data">118</TD>
+    <TD class=3D"r data">23.60</TD>
+    <TD class=3D"r data">118</TD>
+    <TD class=3D"r data">23.60</TD></TR>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">382</TD>
+    <TD class=3D"r data">76.40</TD>
+    <TD class=3D"r data">500</TD>
+    <TD class=3D"r =
+data">100.00</TD></TR></TBODY></TABLE></DIV></DIV><BR></DIV>
+<DIV class=3Dbranch>
+<P style=3D"PAGE-BREAK-AFTER: always"><BR></P>
+<HR SIZE=3D3>
+<A name=3DIDX11></A>
+<TABLE class=3Dsystitleandfootercontainer cellSpacing=3D1 =
+cellPadding=3D1 rules=3Dnone=20
+width=3D"100%" summary=3D"Page Layout" border=3D0 frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"c systemtitle">Frequency of Race and=20
+Ethnicity</TD></TR></TBODY></TABLE><BR>
+<DIV class=3D"c proctitle">The FREQ Procedure</DIV>
+<P>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Freq: One-Way Frequencies" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"r b header" scope=3Dcol>Race_Ethnicity2</TH>
+    <TH class=3D"r b header" scope=3Dcol>Frequency</TH>
+    <TH class=3D"r b header" scope=3Dcol>Percent</TH>
+    <TH class=3D"r b header" scope=3Dcol>Cumulative<BR>Frequency</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Cumulative<BR>Percent</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">267</TD>
+    <TD class=3D"r data">55.17</TD>
+    <TD class=3D"r data">267</TD>
+    <TD class=3D"r data">55.17</TD></TR>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>2</TH>
+    <TD class=3D"r data">92</TD>
+    <TD class=3D"r data">19.01</TD>
+    <TD class=3D"r data">359</TD>
+    <TD class=3D"r data">74.17</TD></TR>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>3</TH>
+    <TD class=3D"r data">37</TD>
+    <TD class=3D"r data">7.64</TD>
+    <TD class=3D"r data">396</TD>
+    <TD class=3D"r data">81.82</TD></TR>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>4</TH>
+    <TD class=3D"r data">88</TD>
+    <TD class=3D"r data">18.18</TD>
+    <TD class=3D"r data">484</TD>
+    <TD class=3D"r data">100.00</TD></TR></TBODY>
+  <TFOOT>
+  <TR>
+    <TH class=3D"c b footer" colSpan=3D5>Frequency Missing =3D=20
+16</TH></TR></TFOOT></TABLE></DIV></DIV><BR></DIV>
+<DIV class=3Dbranch>
+<P style=3D"PAGE-BREAK-AFTER: always"><BR></P>
+<HR SIZE=3D3>
+<A name=3DIDX12></A>
+<TABLE class=3Dsystitleandfootercontainer cellSpacing=3D1 =
+cellPadding=3D1 rules=3Dnone=20
+width=3D"100%" summary=3D"Page Layout" border=3D0 frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"c systemtitle">Frequency of Insurance=20
+Type</TD></TR></TBODY></TABLE><BR>
+<DIV class=3D"c proctitle">The FREQ Procedure</DIV>
+<P>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Freq: One-Way Frequencies" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"r b header" scope=3Dcol>Insurance2</TH>
+    <TH class=3D"r b header" scope=3Dcol>Frequency</TH>
+    <TH class=3D"r b header" scope=3Dcol>Percent</TH>
+    <TH class=3D"r b header" scope=3Dcol>Cumulative<BR>Frequency</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Cumulative<BR>Percent</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">246</TD>
+    <TD class=3D"r data">51.57</TD>
+    <TD class=3D"r data">246</TD>
+    <TD class=3D"r data">51.57</TD></TR>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>2</TH>
+    <TD class=3D"r data">140</TD>
+    <TD class=3D"r data">29.35</TD>
+    <TD class=3D"r data">386</TD>
+    <TD class=3D"r data">80.92</TD></TR>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>3</TH>
+    <TD class=3D"r data">91</TD>
+    <TD class=3D"r data">19.08</TD>
+    <TD class=3D"r data">477</TD>
+    <TD class=3D"r data">100.00</TD></TR></TBODY>
+  <TFOOT>
+  <TR>
+    <TH class=3D"c b footer" colSpan=3D5>Frequency Missing =3D=20
+23</TH></TR></TFOOT></TABLE></DIV></DIV><BR></DIV>
+<DIV class=3Dbranch>
+<P style=3D"PAGE-BREAK-AFTER: always"><BR></P>
+<HR SIZE=3D3>
+<A name=3DIDX13></A>
+<TABLE class=3Dsystitleandfootercontainer cellSpacing=3D1 =
+cellPadding=3D1 rules=3Dnone=20
+width=3D"100%" summary=3D"Page Layout" border=3D0 frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"c systemtitle">Frequency of Annual Wellness=20
+Visits</TD></TR></TBODY></TABLE><BR>
+<DIV class=3D"c proctitle">The FREQ Procedure</DIV>
+<P>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Freq: One-Way Frequencies" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"r b header" scope=3Dcol>Annual_Wellness_Visit2</TH>
+    <TH class=3D"r b header" scope=3Dcol>Frequency</TH>
+    <TH class=3D"r b header" scope=3Dcol>Percent</TH>
+    <TH class=3D"r b header" scope=3Dcol>Cumulative<BR>Frequency</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Cumulative<BR>Percent</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>0</TH>
+    <TD class=3D"r data">156</TD>
+    <TD class=3D"r data">31.20</TD>
+    <TD class=3D"r data">156</TD>
+    <TD class=3D"r data">31.20</TD></TR>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">344</TD>
+    <TD class=3D"r data">68.80</TD>
+    <TD class=3D"r data">500</TD>
+    <TD class=3D"r =
+data">100.00</TD></TR></TBODY></TABLE></DIV></DIV><BR></DIV>
+<DIV class=3Dbranch>
+<P style=3D"PAGE-BREAK-AFTER: always"><BR></P>
+<HR SIZE=3D3>
+<A name=3DIDX14></A>
+<TABLE class=3Dsystitleandfootercontainer cellSpacing=3D1 =
+cellPadding=3D1 rules=3Dnone=20
+width=3D"100%" summary=3D"Page Layout" border=3D0 frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"c systemtitle">Frequency of Assigned Primary Care=20
+  Provider</TD></TR></TBODY></TABLE><BR>
+<DIV class=3D"c proctitle">The FREQ Procedure</DIV>
+<P>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Freq: One-Way Frequencies" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"r b header" scope=3Dcol>PCP_Assigned2</TH>
+    <TH class=3D"r b header" scope=3Dcol>Frequency</TH>
+    <TH class=3D"r b header" scope=3Dcol>Percent</TH>
+    <TH class=3D"r b header" scope=3Dcol>Cumulative<BR>Frequency</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Cumulative<BR>Percent</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>0</TH>
+    <TD class=3D"r data">53</TD>
+    <TD class=3D"r data">10.60</TD>
+    <TD class=3D"r data">53</TD>
+    <TD class=3D"r data">10.60</TD></TR>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">447</TD>
+    <TD class=3D"r data">89.40</TD>
+    <TD class=3D"r data">500</TD>
+    <TD class=3D"r =
+data">100.00</TD></TR></TBODY></TABLE></DIV></DIV><BR></DIV>
+<DIV class=3Dbranch>
+<P style=3D"PAGE-BREAK-AFTER: always"><BR></P>
+<HR SIZE=3D3>
+<A name=3DIDX15></A>
+<TABLE class=3Dsystitleandfootercontainer cellSpacing=3D1 =
+cellPadding=3D1 rules=3Dnone=20
+width=3D"100%" summary=3D"Page Layout" border=3D0 frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"c systemtitle">Crude Logistic Regression: Rural vs =
+Urban Brease=20
+      Cancer Screening</TD></TR></TBODY></TABLE><BR>
+<DIV class=3D"c proctitle">The LOGISTIC Procedure</DIV>
+<P>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Model Information" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D2 scope=3Dcolgroup>Model=20
+  Information</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Data Set</TH>
+    <TD class=3D"l data">WORK.RURAL_MODEL</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Response Variable</TH>
+    <TD class=3D"l data">Up_To_Date_Screening2</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Number of Response Levels</TH>
+    <TD class=3D"l data">2</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Model</TH>
+    <TD class=3D"l data">binary logit</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Optimization Technique</TH>
+    <TD class=3D"l data">Fisher's =
+scoring</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX16></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Observations Summary" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL></COLGROUP>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Number of Observations =
+Read</TH>
+    <TD class=3D"r data">500</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Number of Observations =
+Used</TH>
+    <TD class=3D"r data">500</TD></TR></TBODY></TABLE></DIV></DIV><BR><A =
+
+name=3DIDX17></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Response Profile" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D3 scope=3Dcolgroup>Response =
+Profile</TH></TR>
+  <TR>
+    <TH class=3D"r b header" scope=3Dcol>Ordered<BR>Value</TH>
+    <TH class=3D"l b header" scope=3Dcol>Up_To_Date_Screening2</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Total<BR>Frequency</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>1</TH>
+    <TD class=3D"l data">1</TD>
+    <TD class=3D"r data">382</TD></TR>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>2</TH>
+    <TD class=3D"l data">0</TD>
+    <TD class=3D"r data">118</TD></TR></TBODY></TABLE></DIV><BR>
+<P>
+<DIV align=3Dcenter>
+<TABLE class=3Dproctitle>
+  <TBODY>
+  <TR>
+    <TD class=3D"c proctitle">Probability modeled is=20
+  Up_To_Date_Screening2=3D1.</TD></TR></TBODY></TABLE></DIV>
+<P></P></DIV><BR><A name=3DIDX18></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Class Level Information" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D3 scope=3Dcolgroup>Class Level=20
+  Information</TH></TR>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Class</TH>
+    <TH class=3D"l b header" scope=3Dcol>Value</TH>
+    <TH class=3D"c b header" =
+scope=3Dcol>Design<BR>Variables</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Rural_Urban2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>0</TH>
+    <TD class=3D"r data">0</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TH class=3D"l rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">1</TD></TR></TBODY></TABLE></DIV></DIV><BR><A =
+name=3DIDX19></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Convergence Status" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" scope=3Dcol>Model Convergence =
+Status</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TD class=3D"c data">Convergence criterion (GCONV=3D1E-8)=20
+  satisfied.</TD></TR></TBODY></TABLE></DIV></DIV><BR><A =
+name=3DIDX20></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Fit Statistics" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D3 scope=3Dcolgroup>Model Fit =
+Statistics</TH></TR>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Criterion</TH>
+    <TH class=3D"r b header" scope=3Dcol>Intercept Only</TH>
+    <TH class=3D"r b header" scope=3Dcol>Intercept =
+and<BR>Covariates</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>AIC</TH>
+    <TD class=3D"r data">548.425</TD>
+    <TD class=3D"r data">545.707</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>SC</TH>
+    <TD class=3D"r data">552.640</TD>
+    <TD class=3D"r data">554.136</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>-2 Log L</TH>
+    <TD class=3D"r data">546.425</TD>
+    <TD class=3D"r =
+data">541.707</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX21></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Global Tests" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D4 scope=3Dcolgroup>Testing Global =
+Null=20
+      Hypothesis: BETA=3D0</TH></TR>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Test</TH>
+    <TH class=3D"r b header" scope=3Dcol>Chi-Square</TH>
+    <TH class=3D"r b header" scope=3Dcol>DF</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Pr&nbsp;&gt;&nbsp;ChiSq</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Likelihood Ratio</TH>
+    <TD class=3D"r data">4.7184</TD>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">0.0298</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Score</TH>
+    <TD class=3D"r data">4.8252</TD>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">0.0280</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Wald</TH>
+    <TD class=3D"r data">4.7842</TD>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r =
+data">0.0287</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX22></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Type 3 Tests" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D4 scope=3Dcolgroup>Type 3 =
+Analysis of=20
+    Effects</TH></TR>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Effect</TH>
+    <TH class=3D"r b header" scope=3Dcol>DF</TH>
+    <TH class=3D"r b header" scope=3Dcol>Wald<BR>Chi-Square</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Pr&nbsp;&gt;&nbsp;ChiSq</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Rural_Urban2</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">4.7842</TD>
+    <TD class=3D"r =
+data">0.0287</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX23></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Parameter Estimates" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D7 scope=3Dcolgroup>Analysis of =
+Maximum=20
+      Likelihood Estimates</TH></TR>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Parameter</TH>
+    <TH class=3D"l b header" scope=3Dcol>&nbsp;</TH>
+    <TH class=3D"r b header" scope=3Dcol>DF</TH>
+    <TH class=3D"r b header" scope=3Dcol>Estimate</TH>
+    <TH class=3D"r b header" scope=3Dcol>Standard<BR>Error</TH>
+    <TH class=3D"r b header" scope=3Dcol>Wald<BR>Chi-Square</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Pr&nbsp;&gt;&nbsp;ChiSq</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Intercept</TH>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">1.3488</TD>
+    <TD class=3D"r data">0.1361</TD>
+    <TD class=3D"r data">98.2218</TD>
+    <TD class=3D"r data">&lt;.0001</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Rural_Urban2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data" noWrap>-0.4735</TD>
+    <TD class=3D"r data">0.2165</TD>
+    <TD class=3D"r data">4.7842</TD>
+    <TD class=3D"r =
+data">0.0287</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX24></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Odds Ratios" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D4 scope=3Dcolgroup>Odds Ratio =
+Estimates</TH></TR>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Effect</TH>
+    <TH class=3D"r b header" scope=3Dcol>Point Estimate</TH>
+    <TH class=3D"c b header" colSpan=3D2 scope=3Dcolgroup>95% =
+Wald<BR>Confidence=20
+      Limits</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Rural_Urban2 1 vs 0</TH>
+    <TD class=3D"r data">0.623</TD>
+    <TD class=3D"r data">0.408</TD>
+    <TD class=3D"r =
+data">0.952</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX25></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Association Statistics" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D4 scope=3Dcolgroup>Association of =
+Predicted=20
+      Probabilities and<BR>Observed Responses</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Percent Concordant</TH>
+    <TD class=3D"r data">29.1</TD>
+    <TH class=3D"l rowheader" scope=3Drow>Somers' D</TH>
+    <TD class=3D"r data">0.110</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Percent Discordant</TH>
+    <TD class=3D"r data">18.1</TD>
+    <TH class=3D"l rowheader" scope=3Drow>Gamma</TH>
+    <TD class=3D"r data">0.232</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Percent Tied</TH>
+    <TD class=3D"r data">52.8</TD>
+    <TH class=3D"l rowheader" scope=3Drow>Tau-a</TH>
+    <TD class=3D"r data">0.040</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Pairs</TH>
+    <TD class=3D"r data">45076</TD>
+    <TH class=3D"l rowheader" scope=3Drow>c</TH>
+    <TD class=3D"r =
+data">0.555</TD></TR></TBODY></TABLE></DIV></DIV><BR></DIV>
+<DIV class=3Dbranch>
+<P style=3D"PAGE-BREAK-AFTER: always"><BR></P>
+<HR SIZE=3D3>
+<A name=3DIDX26></A>
+<TABLE class=3Dsystitleandfootercontainer cellSpacing=3D1 =
+cellPadding=3D1 rules=3Dnone=20
+width=3D"100%" summary=3D"Page Layout" border=3D0 frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"c systemtitle">Adjusted Logistic Regression: Breast =
+Cancer=20
+      Screening</TD></TR></TBODY></TABLE><BR>
+<DIV class=3D"c proctitle">The LOGISTIC Procedure</DIV>
+<P>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Model Information" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D2 scope=3Dcolgroup>Model=20
+  Information</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Data Set</TH>
+    <TD class=3D"l data">WORK.ANALYSIS</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Response Variable</TH>
+    <TD class=3D"l data">Up_To_Date_Screening2</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Number of Response Levels</TH>
+    <TD class=3D"l data">2</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Model</TH>
+    <TD class=3D"l data">binary logit</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Optimization Technique</TH>
+    <TD class=3D"l data">Fisher's =
+scoring</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX27></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Observations Summary" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL></COLGROUP>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Number of Observations =
+Read</TH>
+    <TD class=3D"r data">500</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Number of Observations =
+Used</TH>
+    <TD class=3D"r data">463</TD></TR></TBODY></TABLE></DIV></DIV><BR><A =
+
+name=3DIDX28></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Response Profile" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D3 scope=3Dcolgroup>Response =
+Profile</TH></TR>
+  <TR>
+    <TH class=3D"r b header" scope=3Dcol>Ordered<BR>Value</TH>
+    <TH class=3D"l b header" scope=3Dcol>Up_To_Date_Screening2</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Total<BR>Frequency</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>1</TH>
+    <TD class=3D"l data">1</TD>
+    <TD class=3D"r data">356</TD></TR>
+  <TR>
+    <TH class=3D"r rowheader" scope=3Drow>2</TH>
+    <TD class=3D"l data">0</TD>
+    <TD class=3D"r data">107</TD></TR></TBODY></TABLE></DIV><BR>
+<P>
+<DIV align=3Dcenter>
+<TABLE class=3Dproctitle>
+  <TBODY>
+  <TR>
+    <TD class=3D"c proctitle">Probability modeled is=20
+  Up_To_Date_Screening2=3D1.</TD></TR></TBODY></TABLE></DIV>
+<P></P></DIV><BR><BR>
+<P>
+<DIV align=3Dleft>
+<TABLE class=3Dnotecontent>
+  <TBODY>
+  <TR>
+    <TD class=3D"l notebanner">Note:</TD>
+    <TD class=3D"l notecontent">37 observations were deleted due to =
+missing=20
+      values for the response or explanatory=20
+variables.</TD></TR></TBODY></TABLE></DIV>
+<P><A name=3DIDX29></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Class Level Information" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D5 scope=3Dcolgroup>Class Level=20
+  Information</TH></TR>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Class</TH>
+    <TH class=3D"l b header" scope=3Dcol>Value</TH>
+    <TH class=3D"c b header" colSpan=3D3 scope=3Dcolgroup>Design=20
+  Variables</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Rural_Urban2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>0</TH>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">&nbsp;</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TH class=3D"l rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">&nbsp;</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>No_Show_History</TH>
+    <TH class=3D"l rowheader" scope=3Drow>0</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TH class=3D"l rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TH class=3D"l rowheader" scope=3Drow>2</TH>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Race_Ethnicity2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">0</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TH class=3D"l rowheader" scope=3Drow>2</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">0</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TH class=3D"l rowheader" scope=3Drow>3</TH>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">0</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TH class=3D"l rowheader" scope=3Drow>4</TH>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">1</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Insurance2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TH class=3D"l rowheader" scope=3Drow>2</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TH class=3D"l rowheader" scope=3Drow>3</TH>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Annual_Wellness_Visit2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>0</TH>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">&nbsp;</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TH class=3D"l rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">&nbsp;</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>PCP_Assigned2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>0</TH>
+    <TD class=3D"r data">0</TD>
+    <TD class=3D"r data">&nbsp;</TD>
+    <TD class=3D"r data">&nbsp;</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TH class=3D"l rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">&nbsp;</TD>
+    <TD class=3D"r =
+data">&nbsp;</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX30></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Convergence Status" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" scope=3Dcol>Model Convergence =
+Status</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TD class=3D"c data">Convergence criterion (GCONV=3D1E-8)=20
+  satisfied.</TD></TR></TBODY></TABLE></DIV></DIV><BR><A =
+name=3DIDX31></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Fit Statistics" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D3 scope=3Dcolgroup>Model Fit =
+Statistics</TH></TR>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Criterion</TH>
+    <TH class=3D"r b header" scope=3Dcol>Intercept Only</TH>
+    <TH class=3D"r b header" scope=3Dcol>Intercept =
+and<BR>Covariates</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>AIC</TH>
+    <TD class=3D"r data">502.599</TD>
+    <TD class=3D"r data">493.518</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>SC</TH>
+    <TD class=3D"r data">506.737</TD>
+    <TD class=3D"r data">539.033</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>-2 Log L</TH>
+    <TD class=3D"r data">500.599</TD>
+    <TD class=3D"r =
+data">471.518</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX32></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Global Tests" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D4 scope=3Dcolgroup>Testing Global =
+Null=20
+      Hypothesis: BETA=3D0</TH></TR>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Test</TH>
+    <TH class=3D"r b header" scope=3Dcol>Chi-Square</TH>
+    <TH class=3D"r b header" scope=3Dcol>DF</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Pr&nbsp;&gt;&nbsp;ChiSq</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Likelihood Ratio</TH>
+    <TD class=3D"r data">29.0817</TD>
+    <TD class=3D"r data">10</TD>
+    <TD class=3D"r data">0.0012</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Score</TH>
+    <TD class=3D"r data">28.5645</TD>
+    <TD class=3D"r data">10</TD>
+    <TD class=3D"r data">0.0015</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Wald</TH>
+    <TD class=3D"r data">26.2599</TD>
+    <TD class=3D"r data">10</TD>
+    <TD class=3D"r =
+data">0.0034</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX33></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Type 3 Tests" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D4 scope=3Dcolgroup>Type 3 =
+Analysis of=20
+    Effects</TH></TR>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Effect</TH>
+    <TH class=3D"r b header" scope=3Dcol>DF</TH>
+    <TH class=3D"r b header" scope=3Dcol>Wald<BR>Chi-Square</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Pr&nbsp;&gt;&nbsp;ChiSq</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Rural_Urban2</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">5.2891</TD>
+    <TD class=3D"r data">0.0215</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>No_Show_History</TH>
+    <TD class=3D"r data">2</TD>
+    <TD class=3D"r data">4.7962</TD>
+    <TD class=3D"r data">0.0909</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Race_Ethnicity2</TH>
+    <TD class=3D"r data">3</TD>
+    <TD class=3D"r data">9.5248</TD>
+    <TD class=3D"r data">0.0231</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Insurance2</TH>
+    <TD class=3D"r data">2</TD>
+    <TD class=3D"r data">4.5257</TD>
+    <TD class=3D"r data">0.1041</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Annual_Wellness_Visi</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">4.9586</TD>
+    <TD class=3D"r data">0.0260</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>PCP_Assigned2</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">0.8309</TD>
+    <TD class=3D"r =
+data">0.3620</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX34></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Parameter Estimates" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D7 scope=3Dcolgroup>Analysis of =
+Maximum=20
+      Likelihood Estimates</TH></TR>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Parameter</TH>
+    <TH class=3D"l b header" scope=3Dcol>&nbsp;</TH>
+    <TH class=3D"r b header" scope=3Dcol>DF</TH>
+    <TH class=3D"r b header" scope=3Dcol>Estimate</TH>
+    <TH class=3D"r b header" scope=3Dcol>Standard<BR>Error</TH>
+    <TH class=3D"r b header" scope=3Dcol>Wald<BR>Chi-Square</TH>
+    <TH class=3D"r b header" =
+scope=3Dcol>Pr&nbsp;&gt;&nbsp;ChiSq</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Intercept</TH>
+    <TH class=3D"l rowheader" scope=3Drow>&nbsp;</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">1.1146</TD>
+    <TD class=3D"r data">0.4971</TD>
+    <TD class=3D"r data">5.0283</TD>
+    <TD class=3D"r data">0.0249</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Rural_Urban2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data" noWrap>-0.5367</TD>
+    <TD class=3D"r data">0.2334</TD>
+    <TD class=3D"r data">5.2891</TD>
+    <TD class=3D"r data">0.0215</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>No_Show_History</TH>
+    <TH class=3D"l rowheader" scope=3Drow>0</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">0.6768</TD>
+    <TD class=3D"r data">0.3093</TD>
+    <TD class=3D"r data">4.7891</TD>
+    <TD class=3D"r data">0.0286</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>No_Show_History</TH>
+    <TH class=3D"l rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">0.4955</TD>
+    <TD class=3D"r data">0.3666</TD>
+    <TD class=3D"r data">1.8268</TD>
+    <TD class=3D"r data">0.1765</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Race_Ethnicity2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>2</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">0.5910</TD>
+    <TD class=3D"r data">0.3527</TD>
+    <TD class=3D"r data">2.8074</TD>
+    <TD class=3D"r data">0.0938</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Race_Ethnicity2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>3</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data" noWrap>-0.4191</TD>
+    <TD class=3D"r data">0.4185</TD>
+    <TD class=3D"r data">1.0026</TD>
+    <TD class=3D"r data">0.3167</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Race_Ethnicity2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>4</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data" noWrap>-0.5603</TD>
+    <TD class=3D"r data">0.2856</TD>
+    <TD class=3D"r data">3.8472</TD>
+    <TD class=3D"r data">0.0498</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Insurance2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>2</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data" noWrap>-0.2731</TD>
+    <TD class=3D"r data">0.2666</TD>
+    <TD class=3D"r data">1.0497</TD>
+    <TD class=3D"r data">0.3056</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Insurance2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>3</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data" noWrap>-0.6146</TD>
+    <TD class=3D"r data">0.2917</TD>
+    <TD class=3D"r data">4.4396</TD>
+    <TD class=3D"r data">0.0351</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Annual_Wellness_Visi</TH>
+    <TH class=3D"l rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data">0.5344</TD>
+    <TD class=3D"r data">0.2400</TD>
+    <TD class=3D"r data">4.9586</TD>
+    <TD class=3D"r data">0.0260</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>PCP_Assigned2</TH>
+    <TH class=3D"l rowheader" scope=3Drow>1</TH>
+    <TD class=3D"r data">1</TD>
+    <TD class=3D"r data" noWrap>-0.3598</TD>
+    <TD class=3D"r data">0.3947</TD>
+    <TD class=3D"r data">0.8309</TD>
+    <TD class=3D"r =
+data">0.3620</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX35></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Odds Ratios" frame=3Dbox>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D4 scope=3Dcolgroup>Odds Ratio =
+Estimates</TH></TR>
+  <TR>
+    <TH class=3D"l b header" scope=3Dcol>Effect</TH>
+    <TH class=3D"r b header" scope=3Dcol>Point Estimate</TH>
+    <TH class=3D"c b header" colSpan=3D2 scope=3Dcolgroup>95% =
+Wald<BR>Confidence=20
+      Limits</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Rural_Urban2 1 vs 0</TH>
+    <TD class=3D"r data">0.585</TD>
+    <TD class=3D"r data">0.370</TD>
+    <TD class=3D"r data">0.924</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>No_Show_History 0 vs 2</TH>
+    <TD class=3D"r data">1.968</TD>
+    <TD class=3D"r data">1.073</TD>
+    <TD class=3D"r data">3.607</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>No_Show_History 1 vs 2</TH>
+    <TD class=3D"r data">1.641</TD>
+    <TD class=3D"r data">0.800</TD>
+    <TD class=3D"r data">3.367</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Race_Ethnicity2 2 vs 1</TH>
+    <TD class=3D"r data">1.806</TD>
+    <TD class=3D"r data">0.905</TD>
+    <TD class=3D"r data">3.605</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Race_Ethnicity2 3 vs 1</TH>
+    <TD class=3D"r data">0.658</TD>
+    <TD class=3D"r data">0.290</TD>
+    <TD class=3D"r data">1.494</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Race_Ethnicity2 4 vs 1</TH>
+    <TD class=3D"r data">0.571</TD>
+    <TD class=3D"r data">0.326</TD>
+    <TD class=3D"r data">1.000</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Insurance2 2 vs 1</TH>
+    <TD class=3D"r data">0.761</TD>
+    <TD class=3D"r data">0.451</TD>
+    <TD class=3D"r data">1.283</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Insurance2 3 vs 1</TH>
+    <TD class=3D"r data">0.541</TD>
+    <TD class=3D"r data">0.305</TD>
+    <TD class=3D"r data">0.958</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Annual_Wellness_Visi 1 vs =
+0</TH>
+    <TD class=3D"r data">1.706</TD>
+    <TD class=3D"r data">1.066</TD>
+    <TD class=3D"r data">2.731</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>PCP_Assigned2 1 vs 0</TH>
+    <TD class=3D"r data">0.698</TD>
+    <TD class=3D"r data">0.322</TD>
+    <TD class=3D"r =
+data">1.513</TD></TR></TBODY></TABLE></DIV></DIV><BR><A=20
+name=3DIDX36></A>
+<DIV>
+<DIV align=3Dcenter>
+<TABLE class=3Dtable borderColor=3D#c1c1c1 cellSpacing=3D0 =
+cellPadding=3D5 rules=3Dall=20
+summary=3D"Procedure Logistic: Association Statistics" frame=3Dbox>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class=3D"c b header" colSpan=3D4 scope=3Dcolgroup>Association of =
+Predicted=20
+      Probabilities and<BR>Observed Responses</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Percent Concordant</TH>
+    <TD class=3D"r data">66.4</TD>
+    <TH class=3D"l rowheader" scope=3Drow>Somers' D</TH>
+    <TD class=3D"r data">0.341</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Percent Discordant</TH>
+    <TD class=3D"r data">32.3</TD>
+    <TH class=3D"l rowheader" scope=3Drow>Gamma</TH>
+    <TD class=3D"r data">0.346</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Percent Tied</TH>
+    <TD class=3D"r data">1.2</TD>
+    <TH class=3D"l rowheader" scope=3Drow>Tau-a</TH>
+    <TD class=3D"r data">0.122</TD></TR>
+  <TR>
+    <TH class=3D"l rowheader" scope=3Drow>Pairs</TH>
+    <TD class=3D"r data">38092</TD>
+    <TH class=3D"l rowheader" scope=3Drow>c</TH>
+    <TD class=3D"r =
+data">0.671</TD></TR></TBODY></TABLE></DIV></DIV><BR></DIV>
+<TABLE=20
+style=3D"BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: =
+#000000 0px solid"=20
+cellSpacing=3D0 cellPadding=3D0 rules=3Dnone width=3D"100%" =
+frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"l usertext"><SPAN class=3Dc=20
+      style=3D"FONT-SIZE: 14pt; FONT-WEIGHT: bold">EHR Data Validity=20
+      Assessment</SPAN>Data quality is important because the accuracy =
+and=20
+      completeness of EHR data can affect how reliably the dataset =
+reflects the=20
+      quality of care patients receive. When reviewing this dataset, =
+some=20
+      variables are likely to be captured accurately, while certain =
+information=20
+      may be incomplete or missing altogether. Variables like patient =
+ID, age,=20
+      insurance, PCP, and clinic are likely to be captured more =
+consistently=20
+      because they are commonly collected as part of the registration =
+process.=20
+      However, breast cancer screening information may be captured less=20
+      consistently. Follow-up care and missed screening opportunities =
+can also=20
+      be inaccurate when patients are seen outside of the organization. =
+These=20
+      gaps can create measurement bias by underestimating screening =
+rates or=20
+      making disparities appear more significant than they really are. =
+The=20
+      dataset only reflects documented care and does not tell the full =
+story of=20
+      patient=92s care. One of the biggest concerns is imaging performed =
+outside=20
+      of the organization. A patient who receives a mammogram outside of =
+the=20
+      organization may appear overdue if that screening is not =
+documented in the=20
+      EHR. Missing prior mammograms could make screening rates appear =
+lower than=20
+      they actually are. This makes it difficult to measure screening =
+rates=20
+      accurately. Missing prior images can also limit comparison with =
+previous=20
+      mammograms and may contribute to additional imaging, repeat =
+testing,=20
+      delayed follow-up, increased costs, and patient safety concerns. =
+Having=20
+      complete and accessible imaging records can help reduce duplicate =
+testing,=20
+      improve efficiency, and prevent unnecessary costs.Important breast =
+cancer=20
+      screening-related information is also missing from the dataset, =
+including=20
+      mammogram results and how those results are communicated to =
+patients. The=20
+      dataset is also missing the patient's family history, risk status, =
+
+      symptoms, and reasons for declining screening. Without this =
+context, it=20
+      can be difficult to determine whether a screening gap represents =
+patient=20
+      preference, clinical decision-making, outside care, incomplete=20
+      documentation, or a true missed opportunity. The case study =
+demonstrates=20
+      the ways inaccurate EHR data can impact reporting and patient =
+care. The=20
+      case describes a patient who received a delay in diagnosis and =
+care due to=20
+      an abnormal mammogram remaining in a draft report. The automated =
+EHR=20
+      process communicated to the patient and provider that the =
+mammogram was=20
+      normal. This example shows that although EHR data may appear =
+complete, it=20
+      can still be missing important clinical information. Overall, the =
+findings=20
+      provide useful insight into potential disparities in documented =
+breast=20
+      cancer screenings but the EHR may not capture the full picture of=20
+      up-to-date breast cancer screening rates within the healthcare=20
+  system.</TD></TR></TBODY></TABLE>
+<TABLE=20
+style=3D"BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: =
+#000000 0px solid"=20
+cellSpacing=3D0 cellPadding=3D0 rules=3Dnone width=3D"100%" =
+frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"l usertext"><SPAN class=3Dc=20
+      style=3D"FONT-SIZE: 14pt; FONT-WEIGHT: bold">Executive=20
+      Recommendation</SPAN>Executive Recommendation: Improving Breast =
+Cancer=20
+      Screening Performance and Data QualityPrepared for: Chief Quality =
+Officer=20
+      and Quality Improvement CommitteeBreast cancer screening remains =
+below=20
+      organizational targets and varies across patient populations, =
+particularly=20
+      between rural and urban communities. Our analysis identified an =
+important=20
+      geographic disparity in breast cancer screening, with urban =
+patients=20
+      demonstrating higher screening rates than rural patients. Patients =
+who=20
+      received reminders also had higher screening rates, while missed=20
+      appointments and screening opportunities were also evident among =
+patients=20
+      who were not up to date. These findings align with Sprague et al. =
+(2021),=20
+      which identifies important challenges to effective breast cancer =
+control=20
+      in rural settings, including geographic distance and reduced =
+access to=20
+      healthcare services. Sprague et al. (2021) further emphasizes that =
+
+      failures in EHR reporting and follow-up can affect patient safety =
+and the=20
+      reliability of quality measurement. Our findings must also be =
+interpreted=20
+      within the limitations of the EHR-derived data. Mammograms =
+completed=20
+      outside the health system may not be captured in the EHR, =
+potentially=20
+      underestimating screening rates and affecting the accuracy of =
+quality=20
+      measures.Based on our analysis and the evidence presented by =
+Sprague et=20
+      al. (2021), we recommend investing in three coordinated =
+interventions: The=20
+      first recommended intervention is the expansion of reminder =
+systems and=20
+      targeted outreach programs, particularly for rural patients and =
+those with=20
+      missed screening opportunities. The second recommended =
+intervention is=20
+      patient navigation to assist with appointment coordination and =
+barriers to=20
+      screening access. The third recommended intervention is improved =
+health=20
+      information exchange and screening-tracking processes to =
+strengthen the=20
+      completeness and reliability of EHR data. Informatics improvements =
+should=20
+      prioritize incorporating external mammography records and =
+monitoring=20
+      screening performance across patient populations. Over the next =
+year,=20
+      leadership should monitor for an increase in overall screening =
+completion=20
+      rates, a decrease in rural-urban screening gap, and an increase in =
+
+      screening completion following reminder notifications. =
+Organizational=20
+      investment is warranted because this combined strategy directly =
+addresses=20
+      the disparities identified in our analysis while strengthening the =
+data=20
+      infrastructure needed to measure improvement and guide future =
+quality=20
+      initiatives.</TD></TR></TBODY></TABLE>
+<TABLE=20
+style=3D"BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; =
+BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: =
+#000000 0px solid"=20
+cellSpacing=3D0 cellPadding=3D0 rules=3Dnone width=3D"100%" =
+frame=3Dvoid>
+  <TBODY>
+  <TR>
+    <TD class=3D"l usertext"><SPAN class=3Dc=20
+      style=3D"FONT-SIZE: 14pt; FONT-WEIGHT: bold">AI =
+Evaluation</SPAN>Microsoft=20
+      CopilotMicrosoft Copilot was selected among all members to assist =
+with=20
+      generating the AI Executive Recommendation because it provided an=20
+      efficient way to synthesize our team=92s analysis, the required =
+reading,=20
+      EHR-data quality concerns, and project requirements into a concise =
+
+      recommendation appropriate for organizational leadership. Copilot=20
+      performed well summarizing the key findings from the breast cancer =
+
+      screening analysis, limitations of EHR-derived data, trends =
+relating to=20
+      rural populations, no-show appointments, and appointment =
+reminders. It=20
+      also highlighted the importance of rural disparities, which was =
+consistent=20
+      with the required Sprague et al. literature. However, Copilot was =
+used to=20
+      support organization and communication rather than completely =
+replace our=20
+      group=92s analysis or interpretation of the data. The AI-generated =
+response=20
+      required verification and revision. It originally referenced a =
+Harvard EHR=20
+      case study although I provided the Sprague et al. peer reviewed =
+journal in=20
+      the original prompt. This was due to the project=92s instructions=20
+      referencing a Harvard EHR study. Copilot does not have the actual =
+dataset=20
+      so it was not able to determine the magnitude or statistical =
+significance=20
+      of our findings. Overall, Copilot produced a clear, =
+leadership-appropriate=20
+      framework, but human review was still necessary to ensure the =
+final=20
+      recommendation accurately reflects our analysis and supporting=20
+  evidence.</TD></TR></TBODY></TABLE></BODY></HTML>
+
+------=_NextPart_000_0000_01DD8793.F65DD630
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: file:///C:/Users/am736446/Downloads/SGPlot6.png
+
+iVBORw0KGgoAAAANSUhEUgAAAoAAAAHgCAIAAAC6s0uzAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAg
+AElEQVR4nO3deXxTdb7/8W/aLG260y3QuoA4gGxC0SkVLVvBhc3KwKggFNAOwnUZQMblx3grIyp4
+BQRHEKyFy0gFBFeujhco49gqILSUpZZtYColXehC9yW/P841k0nS0KZpv236ej548Djne875nk9O
+zuk7OeckUWVmZgoAANC+1EKIQYMGyS4DAIAuJCsry0N2DQAAdEUEMAAAEhDAAABIQAADACABAQwA
+gAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABASyHyh7LSRJrKyws9Pf3b04N
+VvXrdLqePXsuWbKktra2Hep0rLGxcf369UOGDPH29g4ICLjvvvvS09NlF2Xtiy++uPvuu319fbt1
+63bnnXe+//77sisSwtV7YGt6s9rBfH19+/Xr95//+Z8NDQ2uKq+VFTa/Q8drabujvi22oYNqpf/5
+6mQyMzNNaHd2nwvLSbIKq6qqGjt2bDNraGqnevTRR9uh1AMHDowcObKpqY888ohVVWq1ev/+/e1Q
+WDOtX7/edtOtWLFCdl0u3gNb01tTO9grr7ziqvJaWWHzO3S8lrY76ttiGzqotu0eiPvJzMwkgOXo
+mLvpwYMHBwwY4Onp2czyLGdrbGysrq7+9NNPhRB6vb6NK7Veu5Xt27cLIYKDg3fu3FlaWnrs2LGB
+AwcKIYYNG9YOhTVTaGioEGLPnj2VlZXl5eUbN24UQtx4442y63Kx1gewMtzY2FhRUbFq1SohxE03
+3eSy+rpGACvDbbcN7a4OjhHA0jT/JeTbb78dEhJyyy23mM+g2p3NdtIHH3wQEBBw9913K43//d//
+/atf/Uqr1Q4YMOCTTz5patWenp6bN292IoBNJlNlZaWSfLGxsU5Ucvbs2XHjxvn7+3t7e99xxx3f
+f/+90n7y5MkxY8b4+/sHBATce++958+fN9m8rrcqbNy4cUKITZs2mVuOHTsWGxtrfgfc1LqU3j75
+5JPbbrtNr9ePGDHC8gB57733IiIigoKCnnzyydraWnN7U4/I7sM36969uxAiKSmptLTU7ua1u7qW
+PrmOa7P7SG33paY2SFM7pyWl/b333gsPDw8LC1u7dq3SfvPNNwshzp07ZzKZzp07J4To2bOn3WUt
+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
+vmbNmmvXri1evHjOnDlWnfzhD38YNWpUfn5+enq6udFuP0KI48ePZ2Zmbt++fdq0aUrL0qVLH374
+4eLi4qeffjohIcHx4gBUmZmZgwYNkl0GAGdY3irl4+MzderUt99+28/PTwhx8803nzlzRq1WFxQU
+REdHnz17Vggxbtw4Ly+vp556KiYmRq/XmztRLgP36NHj0KFDERER58+f79Wrl9Jotx+VSnXlypWw
+sDDLxSMiInJzc83dKuwuDiArK4sABjoxJfwaGxt37dqVlJR08ODBoKAgZZKXl1dNTY0yrNVqleGC
+goKpU6dmZGRoNJq0tLSoqChhkaAajaayslKj0dTW1up0OqXRbj/mRSyHlalWt0/bXRxAVlYWp6CB
+Ts/Dw+M3v/nN/PnzLc8qh4SE1NbWKjdIm2MvNDQ0LS2ttLR09erVEyZMsOonPDz88uXLQogrV644
+7scug8FgO0PzFwe6GgIYcBNPPvlkeXn57t27ldEJEyacPHmypqZmw4YNMTExSmP//v0/+ugjtVod
+HBxcVFRk1cPkyZP//Oc/19TUrFixwtxotx+7Jk2atH///pqamtTUVPN5teYvDnQ5mZmZJgCdk7D4
+HLDJZDp79my/fv0qKipMJlNRUdHkyZN9fX2HDh164sQJZYb09PTBgwer1WqNRvPxxx9bdVJSUnLv
+vfdGRESkpqaaG+32Y7le8/DVq1fj4+N9fX2HDBly9OhRB4sDyMzM5BowAADtjWvAAADIQQADACAB
+AQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABI
+QAADACABAQwAgARq2QUALZCVlSW7BMD1+FH2rokARifDnyq4GV5WdlmcggYAQAICGJ2bSqW6bst1
+e7DldA9arXbPnj2O579y5UqL+leUlZUtXLiwR48eOp3u1ltvXb58eUNDgxP9OKGlGwRAc3AKGl2d
+yWRSBlQqlXnY6U4+/vjjRx99dNu2bVOmTGlq5gEDBhQUFLR0FfPmzYuKijp58qSfn19JScmrr776
+0ksvrVixwrmCW8TpzdJScdPXNzXpr6kLbBtVKtXGjRsff/xxyxbnqt161+CmJs38e6ZVy/33379w
+4cL7779fGf3yyy/Xr1//xRdfOLFedGUEMOBK8fHxQohp06bV1tY2NU9hYaETPX/++efvv/++r6+v
+ECI4OHjJkiWDBg1qnwBuT/373mTbeOL0P5qaf9OmTRMmTOjevXvrVz2o50Dbxqzzx20b33rrrYce
+emjs2LFarba2tva5557btWtX6wtAV8MpaLgtlUq1efNmf3//e+65x2g0tnTx4uLiiRMnBgQETJo0
+6erVq81fMD4+vq6uThn+/vvvY2JifH19e/TosWXLFvHL6VzzSd2ysrKHHnooMDDwwQcfLC8vd9Bt
+r169XnvtNfNpZ4PBYH5QJSUl8fHxPj4+AwcOPHz4sNKoUqneeuutIUOGNLUWu43Ke8revXtbnks3
+V2t3alFR0ahRowwGwzvvvNP+J6vfeOONp556yrbd6aevOfr06TNu3Lg1a9YIIdauXTt+/Pg+ffqI
+Jjbp7t27tVqtt7d3dHT03/72N9dWgk6NAIY7S0tLu3TpUnx8/PPPP9/SZZctWxYXF/fzzz9PmTLl
+pZdecq6AhISERYsWFRYWLl++fNGiReKX07nm06TLli17+eWXCwsLH3jggaSkJAddpaSkfPjhhzfe
+eONTTz21Z88ey1tnly5d+vDDDxcXFz/99NMJCQnmdi8vr6+//rqptTS16uPHj2dmZm7fvn3atGm2
+ZdhOfeGFF+Lj43Nycg4dOuTURmqV2NjYbt267d6926pdefry8vJGjRrl9NPnwB//+McNGzYcP358
+w4YNy5YtM6/05Zdfzs/PnzZt2iuvvKI0Tp8+fc2aNdeuXVu8ePGcOXNcXgk6L1VmZiaf60BnkZWV
+ZbW7enh4NDY22m1RqVS5ubm9e/cuLi7u37//5cuXHXdudfmwZ8+eP/74Y1BQUHl5+W233Xbp0qVm
+Lmi3pa6uTqvVKo2WU2+++eYzZ86o1eqCgoLo6OizZ886qLCxsfGHH37Yt2/fgQMHDhw4sGXLlt/+
+9rdCiIiIiNzcXL1eb1XDlStXwsLCmlqL3UbLpcx1Wg7YTo2MjMzOzg4MDDx//nyvXr1ac8E4bvr6
+pk5BN3UN2GQylZaWjh079ptvvgkICDBXZX76iouLBw8e7ODpU2y9a3BTp6BtrwErNm7cuGTJklWr
+VpkvQps3aWNj46233qps0nHjxvn5+T355JPDhw+3eo7+bxU2ezW6gqysLN4Bo3MLCgqqqqoyj1ZW
+VgYGBppHb7zxRiGEv79/UVFRS3u+fPmyv7+/EEKv1zt337IQoqioaPny5Q899JByitJWfn6+RqNR
+qVRhYWH//Oc/Hffm4eERHR39wgsvfP311/v27XvuueeU9oKCAm9vb9v5Q0NDHaylqVUr+doU26lG
+o9HPz08IERER4bj+NhIQEPD888+bt4bi8uXLAQEBylSnnz7H5s2bV1ZWNnfuXHOLeZN6enqaN+m2
+bdsKCwvvv//+sLCwI0eOtEUl6KQIYHRuv/71r0+ePGkePXnyZFRUlHlUudm4tLTUYDC0tOfQ0NCy
+sjIhREVFRbdu3Zq/4O7duzUajTI8ZcqU0tLShISETz75xO7MISEhtbW1JpPJZDLV1NQ46DYkJMRy
+hqFDhyrlCSEMBoPdZc1XZO2upfmrdqx79+7FxcVCiOueY2g78fHxRUVFBw8eNLeEhoZWVlYKIUpK
+Slr09DWfh4eH+X+F3U0aGhqalpZWWlq6evXqCRMmtEUl6KQIYHRuL7zwwjPPPHPq1Knq6urMzMxn
+nnlmyZIl5qkrVqwoLy//4IMPHHwoqCn333//1q1bKyoqdu7cee+99zZzqT179syYMSM1NVUZPX78
++G9/+9sRI0asXr3aPI9Go8nPz1eGJ0yYcPLkyZqamg0bNsTExDjoedKkSX/605+ys7MrKyvz8vLW
+rVv36KOPmift37+/pqYmNTXV7slMu2tp/qodmzJlynvvvVdWVvbqq6863Unrvf3225ZP/f33379z
+586KiootW7Y0/+lrJbubtH///h999JFarQ4ODnbiTAzcWWZmpgnoJOzurn/5y19uueUWrVZ7yy23
+pKSkmNuFEG+++aavr+/kyZNLS0uv27kQwnK0oKDg/vvv9/HxGT9+fEFBgeMFzTQazccff2yetHPn
+zj59+kRERPzXf/2Xuf/p06fr9XpluKioaPLkyb6+vkOHDj1x4oSDtRQUFNx3332BgYEeHh7h4eG/
+//3vq6qqlElXr16Nj4/39fUdMmTI0aNHbR+O3bXYbbRcyjxsO2A5XFhYGBsbGxkZuWPHDrVa7eAh
+XNfYaeua+md3fqunbMOGDeaW5j99ii0xg5r652ApqwLsbtL09PTBgwer1WqrfcOMP8JdU2ZmJjdh
+oTNp0e0qrfliDTihsLDwtttuc+ITX10cN2F1TdyEBaC1wsPD9+7dW1VVtXLlyrvvvlt2OUCnwTdh
+oQux+zURzX+X3MrFO9RaXOjdd99duHDhzz//HBMTk5KSIrscoNMggOG2bEOrlTHWPinYkbPWrgcf
+fPDBBx+UXQXQ+RDA6GT48VQA7oEARmfCvSoA3AY3YQEAIAEBDACABAQwAAASEMAAAEhAAAMAIAEB
+DACABAQwAAASEMAAAEhAAAMAIIFa8N1+AAC0u/8PwlPBaOxQqTsAAAAASUVORK5CYII=
+
+------=_NextPart_000_0000_01DD8793.F65DD630
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: file:///C:/Users/am736446/Downloads/SGPlot7.png
+
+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
+tLQ0Ozt78+bNzz77rGnS0aNHKyoqEhMT67zCNG7cuPPnz1dUVMTGxkZGRtpotMOkSZN27NhhMBjW
+rFlzx5mff/754uLigwcPOrYGcxMnTvzv//7vioqKtWvXmhob1ZGNXd3w9Wg0miZ+3BlwMO4BA/bJ
+zc395S9/6efn5+LiEhQU9PLLL5eVlSmTbt26NWXKFC8vr9DQ0LNnzyqNwuweZH5+/sSJE728vAYO
+HJiRkWGj0XwpUdc9V+upeXl5UVFRISEhH330kVqttq5c/Pxu6KVLl/r06aPctG54DQ2vp7Cw8PHH
+Hw8ODk5MTDQ13rEjczZ2dcMLnjZtmoeHR53rB1oe94ABZ5aXl/fAAw+0iY8mA+0N94ABJxQUFHT4
+8OGysrJ169Y9+uijsssBUDe17AIAONi2bdsWL158/fr1yMjIhIQE2eUAqBuXoAEAaGlcggYAQA4C
+GAAACQhgAAAkIIABAJCAAAYAQAICGAAACQhgAAAkIIABAJCAAAYAQAICGAAACQhgAAAkIIABAJCA
+X0NCW5KWlia7BMDx+EWc9okARhvDUxWcDH9WtltcggYAQAICGG2bSqW6Y8sd12DN7jVotdpPPvnE
+9vw3b95s1PoVBoNh8eLFXbt2dXV1ve+++1avXl1TU2PHeuzQ2B0CoCG4BI32zmg0KgMqlco0bPdK
+Pv7442effXbv3r2TJk2qb+a+ffvm5uY2tot58+aFhYWdP3/e29u7sLBwzZo1r7/++tq1a+0ruFHs
+3i2NFT1tS32T/pG4yLpRpVJt3779ueeeM2+xr9o9jwyob9KM/021aBkzZszixYvHjBmjjP7tb3/b
+smXLX//6Vzv6RXtGAAOONGXKFCHE1KlTKysr65snLy/PjjX/5S9/2blzp5eXlxAiICBg2bJl/fv3
+b5kAbkkP9r7HujHjwr/rmz8uLm7cuHFdunRpetf9u/Wzbkz74Zx144YNG5544omRI0dqtdrKysrl
+y5cfOHCg6QWgveESNJyWSqV6//33fXx8hg4dqtfrG7t4QUHB+PHjfX19J0yYcOvWrYYvOGXKlKqq
+KmX41KlTkZGRXl5eXbt23b17t/jpcq7poq7BYHjiiSf8/PwmT55cXFxsY7Xdu3d/6623TJeddTqd
+aaMKCwunTJni6enZr1+/lJQUpVGlUm3YsCE0NLS+XupsVF5T9uzZ0/xauqnaOqfm5+cPHz5cp9Nt
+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
+
+------=_NextPart_000_0000_01DD8793.F65DD630--

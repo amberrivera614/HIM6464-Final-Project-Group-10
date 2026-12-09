@@ -1,0 +1,3659 @@
+NOTE: Copyright (c) 2025 by SAS Institute Inc., Cary, NC, USA.
+NOTE: SAS (r) Proprietary Software 9.4 (TS1M9)
+      Licensed to UNIV OF CENTRAL FL, BOARD OF TRUSTEES - T&R - SFA, Site 70140745.
+NOTE: This session is executing on the X64_DSRV+  platform.
+
+
+
+NOTE: Analytical products:
+
+      SAS/STAT 15.4
+      SAS/ETS 15.4
+      SAS/OR 15.4
+      SAS/IML 15.4
+      SAS/QC 15.4
+
+NOTE: Additional host information:
+
+ X64_DSRV+ WIN 10.0.26100  Server
+
+NOTE: SAS initialization used:
+      real time           2.55 seconds
+      cpu time            1.87 seconds
+
+1    /*************************************************************************/
+2    /* HIM 6464C Final Project                                               */
+3    /* Evidence-Based Quality Improvement Analytics Project                 */
+4    /*************************************************************************/
+5
+6    /* Name(s): Amber Rivera, Adriann Caprice, Catiana Benoit */
+7    /* Group #: Group 10 */
+8    /* GitHub URL: https://github.com/amberrivera614/HIM6464-Final-Project-Group-10.git */
+9    /* Research Question:Among patients eligible for breast cancer screening within the
+9  ! healthcare system (women aged 40-74 years of age), do breast cancer screening rates
+9  ! differ between rural and urban patients, and is receiving a screening reminder
+9  ! associated with being up-to-date on breast cancer screening? */
+10
+11   /*************************************************************************/
+12   /* LIBNAME STATEMENT                                                     */
+13   /*************************************************************************/
+14
+15   libname final "C:\Users\am736446\Downloads";
+NOTE: Libref FINAL was successfully assigned as follows:
+      Engine:        V9
+      Physical Name: C:\Users\am736446\Downloads
+16
+17   /*************************************************************************/
+18   /* ODS HTML SETUP                                                       */
+19   /*************************************************************************/
+20
+21   ods _all_ close;
+22
+23   ods html path="C:\Users\am736446\Downloads"
+24                               gpath="C:\Users\am736446\Downloads"
+25   file="Final_Project.html"
+26   style=htmlblue;
+NOTE: Writing HTML Body file: Final_Project.html
+27
+28   ods graphics on;
+29   ods escapechar="^";
+30   options accessibletable;
+31   title;
+32   footnote;
+33
+34   /*************************************************************************/
+35   /* PART 1: RESEARCH QUESTION                                        */
+36   /*************************************************************************/
+37
+38   ods escapechar='^';
+39   ods text = "^{style [fontweight=bold fontsize=14pt] Research Question}";
+40
+41   ods text = "Among patients eligible for breast cancer screening within the healthcare
+41 ! system (women aged 40-74 years of age), do breast cancer screening rates differ
+41 ! between rural and urban patients, and is receiving a screening reminder associated
+41 ! with being up-to-date on breast cancer screening?";
+42
+43   ods text = "^{style [fontweight=bold fontsize=14pt] Hypothesis}";
+44
+45   ods text = "Among patients eligibile for breast cancer screening, breast cancer
+45 ! screening rates will differ between rural and urban patients. Patients who recieve a
+45 ! reminder will be more likely to be up-to-date on breast cancer screening than patients
+45 !  who do not receive a reminder.";
+46
+47
+48   /*************************************************************************/
+49   /* PART 2: ANALYSIS                                                      */
+50   /*************************************************************************/
+51
+52   ods text = "
+53   ^{style [fontweight=bold fontsize=14pt] Methods}";
+54
+55   ods text = "
+56
+57   Data Preparation and Formats ";
+58
+59
+60
+61
+62
+63   /*************************************************************************/
+64   /* TABLE 1: DESCRIPTIVE ANALYSIS                                        */
+65   /*************************************************************************/
+66   ods graphics on;
+67
+68   /* Create age groups */
+69   data study_pop;
+70               set final.bc;
+ERROR: File FINAL.BC.DATA does not exist.
+71
+72               length age_group $5;
+73
+74               if 40 <= Age <= 49 then age_group = "40-49";
+75               else if 50 <= Age <= 59 then age_group = "50-59";
+76               else if 60 <= Age <= 69 then age_group = "60-69";
+77               else if 70 <= Age <= 74 then age_group = "70-74";
+78   run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+WARNING: The data set WORK.STUDY_POP may be incomplete.  When this step was stopped there
+         were 0 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.03 seconds
+
+
+79
+80   ods text ="^{style [fontweight=bold fontsize=12pt] Table 1. Study Population
+80 ! Characteristics}";
+81   title "Table 1. Study Population Characteristics";
+82
+83   proc tabulate data=study_pop;
+84               class age_group Race_Ethnicity Rural_Urban;
+ERROR: Variable RACE_ETHNICITY not found.
+ERROR: Variable RURAL_URBAN not found.
+85
+86               table
+87                               (age_group Race_Ethnicity Rural_Urban),
+88                               N="Count";
+89   run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+
+90   title;
+91
+92   title1 "Table 2. Factors Associated with Up-To-Date Breast Cancer Screening";
+93
+
+
+94   proc freq data=study_pop;
+95               tables
+96                               Rural_Urban*Up_To_Date_Screening
+ERROR: Variable RURAL_URBAN not found.
+97                Missed_Screening_Opportunity*Up_To_Date_Screening
+ERROR: Variable UP_TO_DATE_SCREENING not found.
+ERROR: Variable MISSED_SCREENING_OPPORTUNITY not found.
+98                               / chisq;
+ERROR: Variable UP_TO_DATE_SCREENING not found.
+99   run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+100  title1;
+101
+102
+103  /*************************************************************************/
+104  /* GRAPH 1                                                              */
+105  /*************************************************************************/
+106
+107  title1 "Figure 1. Breast Cancer Screening Status by Rural or Urban Residence";
+108
+109  ods graphics on;
+110
+111  title1 "Figure 1. Breast Cancer Screening by Rural or Urban Residence";
+112
+
+
+113  proc sgplot data=final.bc;
+ERROR: File FINAL.BC.DATA does not exist.
+114              vbar Rural_Urban /
+115                              group=Up_To_Date_Screening
+ERROR: No data set open to look up variables.
+116                              groupdisplay=cluster
+ERROR: No data set open to look up variables.
+117                              datalabel;
+118              xaxis label="Residence";
+119              yaxis label="Number of Patients" grid;
+120  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+121  title1;
+122
+123
+124  /*************************************************************************/
+125  /* GRAPH 2                                                              */
+126  /*************************************************************************/
+127
+128  title1 "Figure 2. Breast Cancer Screening Status by Reminder Status";
+129
+
+
+130  proc sgplot data=final.bc;
+ERROR: File FINAL.BC.DATA does not exist.
+131              vbar Reminder_Sent /
+132                              group=Up_To_Date_Screening
+ERROR: No data set open to look up variables.
+133                              groupdisplay=cluster
+ERROR: No data set open to look up variables.
+134                              datalabel;
+135              xaxis label="Screening Reminder Sent";
+136              yaxis label="Number of Patients" grid;
+137  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+138  title1;
+139
+140
+141  /*************************************************************************/
+142  /* CRUDE LOGISTIC REGRESSION                                            */
+143  /*************************************************************************/
+
+
+144  data one;
+145  title1 "Crude Logistic Regression";
+146
+
+NOTE: The data set WORK.ONE has 1 observations and 0 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.03 seconds
+
+
+147  data rural_model;
+148              set final.bc;
+ERROR: File FINAL.BC.DATA does not exist.
+149              if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+150              else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+151
+152              if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening2 = 1;
+153              else if Up_To_Date_Screening = "No" then Up_To_Date_Screening2 = 0;
+154  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+WARNING: The data set WORK.RURAL_MODEL may be incomplete.  When this step was stopped
+         there were 0 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+155
+156  proc freq data=rural_model;
+157              tables Rural_Urban2;
+158              title "Frequency of Rural and Urban Patients";
+159  run;
+
+NOTE: No observations in data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+160
+161  proc format;
+162              value rural
+163              0 = "Urban"
+164              1 = "Rural";
+NOTE: Format RURAL has been output.
+165  run;
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.04 seconds
+
+
+166
+167  proc freq data=rural_model;
+168              tables Up_To_Date_Screening2;
+169              title "Frequency of Breast Cancer Screening";
+170  run;
+
+NOTE: No observations in data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+
+171
+172  proc format;
+173              value screening
+174              0 = "No"
+175              1 = "Yes"
+176  run;
+NOTE: Format SCREENING has been output.
+177
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+178  data one;
+179              set final.bc;
+ERROR: File FINAL.BC.DATA does not exist.
+180              if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+181              else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+182              else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+183              else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+184  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+WARNING: The data set WORK.ONE may be incomplete.  When this step was stopped there were 0
+         observations and 2 variables.
+WARNING: Data set WORK.ONE was not replaced because this step was stopped.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+185
+186  proc freq data=one;
+187              tables Race_Ethnicity2;
+ERROR: Variable RACE_ETHNICITY2 not found.
+188              title "Frequency of Race and Ethnicity";
+189  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+190
+
+
+191  proc format;
+192              value race
+193                              1 = "White"
+194                              2 = "Black"
+195                              3 = "Asian"
+196                              4 = "Hispanic";
+NOTE: Format RACE has been output.
+197  run;
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+198
+199  /* Insurance */
+200
+201  data one;
+202              set final.bc;
+ERROR: File FINAL.BC.DATA does not exist.
+203              if Insurance = "Commercial" then Insurance2 = 1;
+204              else if Insurance = "Medicare" then Insurance2 = 2;
+205              else if Insurance = "Medicaid" then Insurance2 = 3;
+206  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+WARNING: The data set WORK.ONE may be incomplete.  When this step was stopped there were 0
+         observations and 2 variables.
+WARNING: Data set WORK.ONE was not replaced because this step was stopped.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+207
+208  proc freq data=one;
+209              tables Insurance2;
+ERROR: Variable INSURANCE2 not found.
+210              title "Frequency of Insurance Type";
+211  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+212
+
+
+213  proc format;
+214              value insurance
+215              1 = "Commercial"
+216              2 = "Medicare"
+217              3 = "Medicaid"
+218  run;
+NOTE: Format INSURANCE has been output.
+219
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+220  data one;
+221              set final.bc;
+ERROR: File FINAL.BC.DATA does not exist.
+222              if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+223              else if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+224              else if Annual_Wellness_Visit2 = .;
+225  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+WARNING: The data set WORK.ONE may be incomplete.  When this step was stopped there were 0
+         observations and 2 variables.
+WARNING: Data set WORK.ONE was not replaced because this step was stopped.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+226
+227  proc freq data=one;
+228              tables Annual_Wellness_Visit2;
+ERROR: Variable ANNUAL_WELLNESS_VISIT2 not found.
+229              title "Frequency of Annual Wellness Visits";
+230  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+231
+
+
+232  proc format;
+233              value yesno
+234              0 = "No"
+235              1 = "Yes"
+236  run;
+NOTE: Format YESNO has been output.
+237
+238  /* PCP */
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+
+239  data one;
+240              set final.bc;
+ERROR: File FINAL.BC.DATA does not exist.
+241              if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+242              else if PCP_Assigned = "No" then PCP_Assigned2 = 0;
+243              else PCP_Assigned2 = .;
+244  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+WARNING: The data set WORK.ONE may be incomplete.  When this step was stopped there were 0
+         observations and 2 variables.
+WARNING: Data set WORK.ONE was not replaced because this step was stopped.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+245
+246  proc freq data=one;
+247              tables PCP_Assigned2;
+ERROR: Variable PCP_ASSIGNED2 not found.
+248              title "Frequency of Assigned Primary Care Provider";
+249  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+250
+251  title1 "Crude Logistic Regression";
+252
+
+
+253  proc logistic data=rural_model descending;
+254              class Rural_Urban2 (ref="0") / param=ref;
+255              model Up_To_Date_Screening2 = Rural_Urban2;
+256              title "Crude Logistic Regression: Rural vs Urban Brease Cancer Screening";
+257  run;
+
+NOTE: No observations in data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+
+258
+259
+260  /*************************************************************************/
+261  /* ADJUSTED LOGISTIC REGRESSION                                         */
+262  /*************************************************************************/
+263
+264  title1 "Adjusted Logistic Regression";
+265
+266  title1 "Adjusted Logistic Regression";
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+ERROR: File FINAL.BC.DATA does not exist.
+NOTE: The SAS System stopped processing this step because of errors.
+267  proc logistic data =final.bc descending;
+268              class Rural_Urban2 (ref="0")
+269                              No_Show_History
+270                              Race_Ethnicity2 (ref="1")
+271                              Insurance2 (ref="1")
+272                              Annual_Wellness_Visit2 (ref="0")
+273                              PCP_Assigned2 (ref="0") / param=ref;
+274
+275              model Up_To_Date_Screening2 =
+276                              Rural_Urban2
+277                              No_Show_History
+278                              Race_Ethnicity2
+279                              Insurance2
+280                              Annual_Wellness_Visit2
+281                              PCP_Assigned2;
+282
+283              title "Adjusted Logistic Regression: Breast Cancer Screening";
+284  run;
+285
+286
+287  /*************************************************************************/
+288  /* PART 3: EHR DATA VALIDITY                                        */
+289  /*************************************************************************/
+290
+291  ods text = "
+292  ^{style [fontweight=bold fontsize=14pt] EHR Data Validity Assessment}
+293
+294  Data quality is important because the accuracy and completeness of EHR data can affect
+294!  how reliably the dataset reflects the quality of care patients receive. When
+294! reviewing this dataset, some variables are likely to be captured accurately, while
+294! certain information may be incomplete or missing altogether.  Variables like patient
+294! ID, age, insurance, PCP, and clinic are likely to be captured more consistently
+294! because they are commonly collected as part of the registration process.  However,
+294! breast cancer screening information may be captured less consistently. Follow-up care
+294! and missed screening opportunities can also be inaccurate when patients are seen
+294! outside of the organization. These gaps can create measurement bias by underestimating
+294!  screening rates or making disparities appear more significant than they really are.
+294! The dataset only reflects documented care and does not tell the full story of
+294! patient’s care. One of the biggest concerns is imaging performed outside of the
+294! organization. A patient who receives a mammogram outside of the organization may
+294! appear overdue if that screening is not documented in the EHR.  Missing prior
+294! mammograms could make screening rates appear lower than they actually are. This makes
+294! it difficult to measure screening rates accurately. Missing prior images can also
+294! limit comparison with previous mammograms and may contribute to additional imaging,
+294! repeat testing, delayed follow-up, increased costs, and patient safety concerns.
+294! Having complete and accessible imaging records can help reduce duplicate testing,
+294! improve efficiency, and prevent unnecessary costs.
+295
+296  Important breast cancer screening-related information is also missing from the
+296! dataset, including mammogram results and how those results are communicated to
+296! patients. The dataset is also missing the patient's family history, risk status,
+296! symptoms, and reasons for declining screening.  Without this context, it can be
+296! difficult to determine whether a screening gap represents patient preference, clinical
+296!  decision-making, outside care, incomplete documentation, or a true missed
+296! opportunity. The case study demonstrates the ways inaccurate EHR data can impact
+296! reporting and patient care.  The case describes a patient who received a delay in
+296! diagnosis and care due to an abnormal mammogram remaining in a draft report.  The
+296! automated EHR process communicated to the patient and provider that the mammogram was
+296! normal.  This example shows that although EHR data may appear complete, it can still
+296! be missing important clinical information. Overall, the findings provide useful
+296! insight into potential disparities in documented breast cancer screenings but the EHR
+296! may not capture the full picture of up-to-date breast cancer screening rates within
+296! the healthcare system.
+NOTE: The quoted string currently being processed has become more than 2000 characters
+      long.  You might have unbalanced quotation marks.
+297
+298  ";
+299
+300  /*************************************************************************/
+301  /* PART 4: EXECUTIVE RECOMMENDATION                                 */
+302  /*************************************************************************/
+303
+304  ods text = "
+305  ^{style [fontweight=bold fontsize=14pt] Executive Recommendation}
+306  Executive Recommendation: Improving Breast Cancer Screening Performance and Data
+306! Quality
+307  Prepared for: Chief Quality Officer and Quality Improvement Committee
+308  Breast cancer screening remains below organizational targets and varies across patient
+308!  populations, particularly between rural and urban communities. Our analysis
+308! identified an important geographic disparity in breast cancer screening, with urban
+308! patients demonstrating higher screening rates than rural patients. Patients who
+308! received reminders also had higher screening rates, while missed appointments and
+308! screening opportunities were also evident among patients who were not up to date.
+308! These findings align with Sprague et al. (2021), which identifies important challenges
+308!  to effective breast cancer control in rural settings, including geographic distance
+308! and reduced access to healthcare services. Sprague et al. (2021) further emphasizes
+308! that failures in EHR reporting and follow-up can affect patient safety and the
+308! reliability of quality measurement. Our findings must also be interpreted within the
+308! limitations of the EHR-derived data. Mammograms completed outside the health system
+308! may not be captured in the EHR, potentially underestimating screening rates and
+308! affecting the accuracy of quality measures.
+309  Based on our analysis and the evidence presented by Sprague et al. (2021), we
+309! recommend investing in three coordinated interventions: The first recommended
+309! intervention is the expansion of reminder systems and targeted outreach programs,
+309! particularly for rural patients and those with missed screening opportunities. The
+309! second recommended intervention is patient navigation to assist with appointment
+309! coordination and barriers to screening access. The third recommended intervention is
+309! improved health information exchange and screening-tracking processes to strengthen
+309! the completeness and reliability of EHR data. Informatics improvements should
+309! prioritize incorporating external mammography records and monitoring screening
+309! performance across patient populations. Over the next year, leadership should monitor
+309! for an increase in overall screening completion rates, a decrease in rural-urban
+309! screening gap, and an increase in screening completion following reminder
+309! notifications. Organizational investment is warranted because this combined strategy
+309! directly addresses the disparities identified in our analysis while strengthening the
+309! data infrastructure needed to measure improvement and guide future quality
+309! initiatives.
+NOTE: The quoted string currently being processed has become more than 2000 characters
+      long.  You might have unbalanced quotation marks.
+310  ";
+311
+312  /*************************************************************************/
+313  /* PART 5: AI EVALUATION
+313!       */
+314  /*************************************************************************/
+315
+316  ods text = "
+317  ^{style [fontweight=bold fontsize=14pt] AI Evaluation}
+318  Microsoft Copilot
+319  Microsoft Copilot was selected among all members to assist with generating the AI
+319! Executive Recommendation because it provided an efficient way to synthesize our team’s
+319!  analysis, the required reading, EHR-data quality concerns, and project requirements
+319! into a concise recommendation appropriate for organizational leadership. Copilot
+319! performed well summarizing the key findings from the breast cancer screening analysis,
+319!  limitations of EHR-derived data, trends relating to rural populations, no-show
+319! appointments, and appointment reminders. It also highlighted the importance of rural
+319! disparities, which was consistent with the required Sprague et al. literature.
+319! However, Copilot was used to support organization and communication rather than
+319! completely replace our group’s analysis or interpretation of the data. The
+319! AI-generated response required verification and revision. It originally referenced a
+319! Harvard EHR case study although I provided the Sprague et al. peer reviewed journal in
+319!  the original prompt. This was due to the project’s instructions referencing a Harvard
+319!  EHR study. Copilot does not have the actual dataset so it was not able to determine
+319! the magnitude or statistical significance of our findings. Overall, Copilot produced a
+319!  clear, leadership-appropriate framework, but human review was still necessary to
+319! ensure the final recommendation accurately reflects our analysis and supporting
+319! evidence.
+320
+321  ";
+322  /*************************************************************************/
+323  /* CLOSE ODS                                                            */
+324  /*************************************************************************/
+325  ods _all_ close;
+
+326  /*************************************************************************/
+327  /* HIM 6464C Final Project                                               */
+328  /* Evidence-Based Quality Improvement Analytics Project                 */
+329  /*************************************************************************/
+330
+331  /* Name(s): Amber Rivera, Adriann Caprice, Catiana Benoit */
+332  /* Group #: Group 10 */
+333  /* GitHub URL: https://github.com/amberrivera614/HIM6464-Final-Project-Group-10.git */
+334  /* Research Question:Among patients eligible for breast cancer screening within the
+334! healthcare system (women aged 40-74 years of age), do breast cancer screening rates
+334! differ between rural and urban patients, and is receiving a screening reminder
+334! associated with being up-to-date on breast cancer screening? */
+335
+336  /*************************************************************************/
+337  /* LIBNAME STATEMENT                                                     */
+338  /*************************************************************************/
+339
+340  libname final "C:\Users\am736446\Downloads";
+NOTE: Libref FINAL was successfully assigned as follows:
+      Engine:        V9
+      Physical Name: C:\Users\am736446\Downloads
+341
+342  /*************************************************************************/
+343  /* ODS HTML SETUP                                                       */
+344  /*************************************************************************/
+345
+346  ods _all_ close;
+347
+348  ods html path="C:\Users\am736446\Downloads"
+349                              gpath="C:\Users\am736446\Downloads"
+350  file="Final_Project.html"
+351  style=htmlblue;
+NOTE: Writing HTML Body file: Final_Project.html
+352
+353  ods graphics on;
+354  ods escapechar="^";
+355  options accessibletable;
+356  title;
+357  footnote;
+358
+359  /*************************************************************************/
+360  /* PART 1: RESEARCH QUESTION                                        */
+361  /*************************************************************************/
+362
+363  ods escapechar='^';
+364  ods text = "^{style [fontweight=bold fontsize=14pt] Research Question}";
+365
+366  ods text = "Among patients eligible for breast cancer screening within the healthcare
+366! system (women aged 40-74 years of age), do breast cancer screening rates differ
+366! between rural and urban patients, and is receiving a screening reminder associated
+366! with being up-to-date on breast cancer screening?";
+367
+368  ods text = "^{style [fontweight=bold fontsize=14pt] Hypothesis}";
+369
+370  ods text = "Among patients eligibile for breast cancer screening, breast cancer
+370! screening rates will differ between rural and urban patients. Patients who recieve a
+370! reminder will be more likely to be up-to-date on breast cancer screening than patients
+370!  who do not receive a reminder.";
+371
+372
+373  /*************************************************************************/
+374  /* PART 2: ANALYSIS                                                      */
+375  /*************************************************************************/
+376
+377  ods text = "
+378  ^{style [fontweight=bold fontsize=14pt] Methods}";
+379
+380  ods text = "
+381
+382  Data Preparation and Formats ";
+383
+384
+385
+386
+387
+388  /*************************************************************************/
+389  /* TABLE 1: DESCRIPTIVE ANALYSIS                                        */
+390  /*************************************************************************/
+391  ods graphics on;
+392
+393  /* Create age groups */
+394  data study_pop;
+395              set final.bc;
+396
+397              length age_group $5;
+398
+399              if 40 <= Age <= 49 then age_group = "40-49";
+400              else if 50 <= Age <= 59 then age_group = "50-59";
+401              else if 60 <= Age <= 69 then age_group = "60-69";
+402              else if 70 <= Age <= 74 then age_group = "70-74";
+403  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.STUDY_POP has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+404
+405  ods text ="^{style [fontweight=bold fontsize=12pt] Table 1. Study Population
+405! Characteristics}";
+406  title "Table 1. Study Population Characteristics";
+407
+408  proc tabulate data=study_pop;
+409              class age_group Race_Ethnicity Rural_Urban;
+410
+411              table
+412                              (age_group Race_Ethnicity Rural_Urban),
+413                              N="Count";
+414  run;
+
+NOTE: There were 500 observations read from the data set WORK.STUDY_POP.
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.03 seconds
+
+
+415  title;
+416
+417  title1 "Table 2. Factors Associated with Up-To-Date Breast Cancer Screening";
+418
+419  proc freq data=study_pop;
+420              tables
+421                              Rural_Urban*Up_To_Date_Screening
+422               Missed_Screening_Opportunity*Up_To_Date_Screening
+423                              / chisq;
+424  run;
+
+NOTE: There were 500 observations read from the data set WORK.STUDY_POP.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.03 seconds
+
+
+425  title1;
+426
+427
+428  /*************************************************************************/
+429  /* GRAPH 1                                                              */
+430  /*************************************************************************/
+431
+432  title1 "Figure 1. Breast Cancer Screening Status by Rural or Urban Residence";
+433
+434  ods graphics on;
+435
+436  title1 "Figure 1. Breast Cancer Screening by Rural or Urban Residence";
+437
+438  proc sgplot data=final.bc;
+439              vbar Rural_Urban /
+440                              group=Up_To_Date_Screening
+441                              groupdisplay=cluster
+442                              datalabel;
+443              xaxis label="Residence";
+444              yaxis label="Number of Patients" grid;
+445  run;
+
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.36 seconds
+      cpu time            0.12 seconds
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+
+446  title1;
+447
+448
+449  /*************************************************************************/
+450  /* GRAPH 2                                                              */
+451  /*************************************************************************/
+452
+453  title1 "Figure 2. Breast Cancer Screening Status by Reminder Status";
+454
+455  proc sgplot data=final.bc;
+456              vbar Reminder_Sent /
+457                              group=Up_To_Date_Screening
+458                              groupdisplay=cluster
+459                              datalabel;
+460              xaxis label="Screening Reminder Sent";
+461              yaxis label="Number of Patients" grid;
+462  run;
+
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.14 seconds
+      cpu time            0.06 seconds
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+
+463  title1;
+464
+465
+466  /*************************************************************************/
+467  /* CRUDE LOGISTIC REGRESSION                                            */
+468  /*************************************************************************/
+469  data one;
+470  title1 "Crude Logistic Regression";
+471
+
+NOTE: The data set WORK.ONE has 1 observations and 0 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.00 seconds
+
+
+472  data rural_model;
+473              set final.bc;
+474              if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+475              else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+476
+477              if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening2 = 1;
+478              else if Up_To_Date_Screening = "No" then Up_To_Date_Screening2 = 0;
+479  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.RURAL_MODEL has 500 observations and 24 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+480
+481  proc freq data=rural_model;
+482              tables Rural_Urban2;
+483              title "Frequency of Rural and Urban Patients";
+484  run;
+
+NOTE: There were 500 observations read from the data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.03 seconds
+
+
+485
+486  proc format;
+487              value rural
+488              0 = "Urban"
+489              1 = "Rural";
+NOTE: Format RURAL is already on the library WORK.FORMATS.
+NOTE: Format RURAL has been output.
+490  run;
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+491
+492  proc freq data=rural_model;
+493              tables Up_To_Date_Screening2;
+494              title "Frequency of Breast Cancer Screening";
+495  run;
+
+NOTE: There were 500 observations read from the data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+496
+497  proc format;
+498              value screening
+499              0 = "No"
+500              1 = "Yes"
+501  run;
+NOTE: Format SCREENING is already on the library WORK.FORMATS.
+NOTE: Format SCREENING has been output.
+502
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+503  data one;
+504              set final.bc;
+505              if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+506              else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+507              else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+508              else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+509  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+510
+511  proc freq data=one;
+512              tables Race_Ethnicity2;
+513              title "Frequency of Race and Ethnicity";
+514  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+515
+516  proc format;
+517              value race
+518                              1 = "White"
+519                              2 = "Black"
+520                              3 = "Asian"
+521                              4 = "Hispanic";
+NOTE: Format RACE is already on the library WORK.FORMATS.
+NOTE: Format RACE has been output.
+522  run;
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+523
+524  /* Insurance */
+525
+526  data one;
+527              set final.bc;
+528              if Insurance = "Commercial" then Insurance2 = 1;
+529              else if Insurance = "Medicare" then Insurance2 = 2;
+530              else if Insurance = "Medicaid" then Insurance2 = 3;
+531  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+532
+533  proc freq data=one;
+534              tables Insurance2;
+535              title "Frequency of Insurance Type";
+536  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+537
+538  proc format;
+539              value insurance
+540              1 = "Commercial"
+541              2 = "Medicare"
+542              3 = "Medicaid"
+543  run;
+NOTE: Format INSURANCE is already on the library WORK.FORMATS.
+NOTE: Format INSURANCE has been output.
+544
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+545  data one;
+546              set final.bc;
+547              if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+548              else if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+549              else if Annual_Wellness_Visit2 = .;
+550  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+551
+552  proc freq data=one;
+553              tables Annual_Wellness_Visit2;
+554              title "Frequency of Annual Wellness Visits";
+555  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.00 seconds
+
+
+556
+557  proc format;
+558              value yesno
+559              0 = "No"
+560              1 = "Yes"
+561  run;
+NOTE: Format YESNO is already on the library WORK.FORMATS.
+NOTE: Format YESNO has been output.
+562
+563  /* PCP */
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+
+564  data one;
+565              set final.bc;
+566              if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+567              else if PCP_Assigned = "No" then PCP_Assigned2 = 0;
+568              else PCP_Assigned2 = .;
+569  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+570
+571  proc freq data=one;
+572              tables PCP_Assigned2;
+573              title "Frequency of Assigned Primary Care Provider";
+574  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+575
+576  title1 "Crude Logistic Regression";
+577
+578  proc logistic data=rural_model descending;
+579              class Rural_Urban2 (ref="0") / param=ref;
+580              model Up_To_Date_Screening2 = Rural_Urban2;
+581              title "Crude Logistic Regression: Rural vs Urban Brease Cancer Screening";
+582  run;
+
+NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening2=1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 500 observations read from the data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.06 seconds
+
+
+583
+584
+585  /*************************************************************************/
+586  /* ADJUSTED LOGISTIC REGRESSION                                         */
+587  /*************************************************************************/
+588
+589  title1 "Adjusted Logistic Regression";
+590
+591  title1 "Adjusted Logistic Regression";
+592  proc logistic data =final.bc descending;
+593              class Rural_Urban2 (ref="0")
+ERROR: Variable RURAL_URBAN2 not found.
+594                              No_Show_History
+595                              Race_Ethnicity2 (ref="1")
+ERROR: Variable RACE_ETHNICITY2 not found.
+596                              Insurance2 (ref="1")
+ERROR: Variable INSURANCE2 not found.
+597                              Annual_Wellness_Visit2 (ref="0")
+ERROR: Variable ANNUAL_WELLNESS_VISIT2 not found.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+ERROR: Variable PCP_ASSIGNED2 not found.
+NOTE: The SAS System stopped processing this step because of errors.
+598                              PCP_Assigned2 (ref="0") / param=ref;
+599
+600              model Up_To_Date_Screening2 =
+601                              Rural_Urban2
+602                              No_Show_History
+603                              Race_Ethnicity2
+604                              Insurance2
+605                              Annual_Wellness_Visit2
+606                              PCP_Assigned2;
+607
+608              title "Adjusted Logistic Regression: Breast Cancer Screening";
+609  run;
+610
+611
+612  /*************************************************************************/
+613  /* PART 3: EHR DATA VALIDITY                                        */
+614  /*************************************************************************/
+615
+616  ods text = "
+617  ^{style [fontweight=bold fontsize=14pt] EHR Data Validity Assessment}
+618
+619  Data quality is important because the accuracy and completeness of EHR data can affect
+619!  how reliably the dataset reflects the quality of care patients receive. When
+619! reviewing this dataset, some variables are likely to be captured accurately, while
+619! certain information may be incomplete or missing altogether.  Variables like patient
+619! ID, age, insurance, PCP, and clinic are likely to be captured more consistently
+619! because they are commonly collected as part of the registration process.  However,
+619! breast cancer screening information may be captured less consistently. Follow-up care
+619! and missed screening opportunities can also be inaccurate when patients are seen
+619! outside of the organization. These gaps can create measurement bias by underestimating
+619!  screening rates or making disparities appear more significant than they really are.
+619! The dataset only reflects documented care and does not tell the full story of
+619! patient’s care. One of the biggest concerns is imaging performed outside of the
+619! organization. A patient who receives a mammogram outside of the organization may
+619! appear overdue if that screening is not documented in the EHR.  Missing prior
+619! mammograms could make screening rates appear lower than they actually are. This makes
+619! it difficult to measure screening rates accurately. Missing prior images can also
+619! limit comparison with previous mammograms and may contribute to additional imaging,
+619! repeat testing, delayed follow-up, increased costs, and patient safety concerns.
+619! Having complete and accessible imaging records can help reduce duplicate testing,
+619! improve efficiency, and prevent unnecessary costs.
+620
+621  Important breast cancer screening-related information is also missing from the
+621! dataset, including mammogram results and how those results are communicated to
+621! patients. The dataset is also missing the patient's family history, risk status,
+621! symptoms, and reasons for declining screening.  Without this context, it can be
+621! difficult to determine whether a screening gap represents patient preference, clinical
+621!  decision-making, outside care, incomplete documentation, or a true missed
+621! opportunity. The case study demonstrates the ways inaccurate EHR data can impact
+621! reporting and patient care.  The case describes a patient who received a delay in
+621! diagnosis and care due to an abnormal mammogram remaining in a draft report.  The
+621! automated EHR process communicated to the patient and provider that the mammogram was
+621! normal.  This example shows that although EHR data may appear complete, it can still
+621! be missing important clinical information. Overall, the findings provide useful
+621! insight into potential disparities in documented breast cancer screenings but the EHR
+621! may not capture the full picture of up-to-date breast cancer screening rates within
+621! the healthcare system.
+NOTE: The quoted string currently being processed has become more than 2000 characters
+      long.  You might have unbalanced quotation marks.
+622
+623  ";
+624
+625  /*************************************************************************/
+626  /* PART 4: EXECUTIVE RECOMMENDATION                                 */
+627  /*************************************************************************/
+628
+629  ods text = "
+630  ^{style [fontweight=bold fontsize=14pt] Executive Recommendation}
+631  Executive Recommendation: Improving Breast Cancer Screening Performance and Data
+631! Quality
+632  Prepared for: Chief Quality Officer and Quality Improvement Committee
+633  Breast cancer screening remains below organizational targets and varies across patient
+633!  populations, particularly between rural and urban communities. Our analysis
+633! identified an important geographic disparity in breast cancer screening, with urban
+633! patients demonstrating higher screening rates than rural patients. Patients who
+633! received reminders also had higher screening rates, while missed appointments and
+633! screening opportunities were also evident among patients who were not up to date.
+633! These findings align with Sprague et al. (2021), which identifies important challenges
+633!  to effective breast cancer control in rural settings, including geographic distance
+633! and reduced access to healthcare services. Sprague et al. (2021) further emphasizes
+633! that failures in EHR reporting and follow-up can affect patient safety and the
+633! reliability of quality measurement. Our findings must also be interpreted within the
+633! limitations of the EHR-derived data. Mammograms completed outside the health system
+633! may not be captured in the EHR, potentially underestimating screening rates and
+633! affecting the accuracy of quality measures.
+634  Based on our analysis and the evidence presented by Sprague et al. (2021), we
+634! recommend investing in three coordinated interventions: The first recommended
+634! intervention is the expansion of reminder systems and targeted outreach programs,
+634! particularly for rural patients and those with missed screening opportunities. The
+634! second recommended intervention is patient navigation to assist with appointment
+634! coordination and barriers to screening access. The third recommended intervention is
+634! improved health information exchange and screening-tracking processes to strengthen
+634! the completeness and reliability of EHR data. Informatics improvements should
+634! prioritize incorporating external mammography records and monitoring screening
+634! performance across patient populations. Over the next year, leadership should monitor
+634! for an increase in overall screening completion rates, a decrease in rural-urban
+634! screening gap, and an increase in screening completion following reminder
+634! notifications. Organizational investment is warranted because this combined strategy
+634! directly addresses the disparities identified in our analysis while strengthening the
+634! data infrastructure needed to measure improvement and guide future quality
+634! initiatives.
+NOTE: The quoted string currently being processed has become more than 2000 characters
+      long.  You might have unbalanced quotation marks.
+635  ";
+636
+637  /*************************************************************************/
+638  /* PART 5: AI EVALUATION
+638!       */
+639  /*************************************************************************/
+640
+641  ods text = "
+642  ^{style [fontweight=bold fontsize=14pt] AI Evaluation}
+643  Microsoft Copilot
+644  Microsoft Copilot was selected among all members to assist with generating the AI
+644! Executive Recommendation because it provided an efficient way to synthesize our team’s
+644!  analysis, the required reading, EHR-data quality concerns, and project requirements
+644! into a concise recommendation appropriate for organizational leadership. Copilot
+644! performed well summarizing the key findings from the breast cancer screening analysis,
+644!  limitations of EHR-derived data, trends relating to rural populations, no-show
+644! appointments, and appointment reminders. It also highlighted the importance of rural
+644! disparities, which was consistent with the required Sprague et al. literature.
+644! However, Copilot was used to support organization and communication rather than
+644! completely replace our group’s analysis or interpretation of the data. The
+644! AI-generated response required verification and revision. It originally referenced a
+644! Harvard EHR case study although I provided the Sprague et al. peer reviewed journal in
+644!  the original prompt. This was due to the project’s instructions referencing a Harvard
+644!  EHR study. Copilot does not have the actual dataset so it was not able to determine
+644! the magnitude or statistical significance of our findings. Overall, Copilot produced a
+644!  clear, leadership-appropriate framework, but human review was still necessary to
+644! ensure the final recommendation accurately reflects our analysis and supporting
+644! evidence.
+645
+646  ";
+647  /*************************************************************************/
+648  /* CLOSE ODS                                                            */
+649  /*************************************************************************/
+650  ods _all_ close;
+
+651  title1 "Adjusted Logistic Regression";
+652
+653  title1 "Adjusted Logistic Regression";
+654  proc logistic data =final.bc descending;
+655              class Rural_Urban2 (ref="0")
+ERROR: Variable RURAL_URBAN2 not found.
+656                              No_Show_History
+657                              Race_Ethnicity2 (ref="1")
+ERROR: Variable RACE_ETHNICITY2 not found.
+658                              Insurance2 (ref="1")
+ERROR: Variable INSURANCE2 not found.
+659                              Annual_Wellness_Visit2 (ref="0")
+ERROR: Variable ANNUAL_WELLNESS_VISIT2 not found.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+ERROR: Variable PCP_ASSIGNED2 not found.
+NOTE: The SAS System stopped processing this step because of errors.
+660                              PCP_Assigned2 (ref="0") / param=ref;
+661
+662              model Up_To_Date_Screening2 =
+663                              Rural_Urban2
+664                              No_Show_History
+665                              Race_Ethnicity2
+666                              Insurance2
+667                              Annual_Wellness_Visit2
+668                              PCP_Assigned2;
+669
+670              title "Adjusted Logistic Regression: Breast Cancer Screening";
+671  run;
+
+
+672  proc logistic data =one descending;
+673              class Rural_Urban2 (ref="0")
+ERROR: Variable RURAL_URBAN2 not found.
+674                              No_Show_History
+675                              Race_Ethnicity2 (ref="1")
+ERROR: Variable RACE_ETHNICITY2 not found.
+676                              Insurance2 (ref="1")
+ERROR: Variable INSURANCE2 not found.
+677                              Annual_Wellness_Visit2 (ref="0")
+ERROR: Variable ANNUAL_WELLNESS_VISIT2 not found.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+NOTE: The SAS System stopped processing this step because of errors.
+678                              PCP_Assigned2 (ref="0") / param=ref;
+679
+680              model Up_To_Date_Screening2 =
+681                              Rural_Urban2
+682                              No_Show_History
+683                              Race_Ethnicity2
+684                              Insurance2
+685                              Annual_Wellness_Visit2
+686                              PCP_Assigned2;
+687
+688              title "Adjusted Logistic Regression: Breast Cancer Screening";
+
+
+689  /*************************************************************************/
+690  /* HIM 6464C Final Project                                               */
+691  /* Evidence-Based Quality Improvement Analytics Project                 */
+692  /*************************************************************************/
+693
+694  /* Name(s): Amber Rivera, Adriann Caprice, Catiana Benoit */
+695  /* Group #: Group 10 */
+696  /* GitHub URL: https://github.com/amberrivera614/HIM6464-Final-Project-Group-10.git */
+697  /* Research Question:Among patients eligible for breast cancer screening within the
+697! healthcare system (women aged 40-74 years of age), do breast cancer screening rates
+697! differ between rural and urban patients, and is receiving a screening reminder
+697! associated with being up-to-date on breast cancer screening? */
+698
+699  /*************************************************************************/
+700  /* LIBNAME STATEMENT                                                     */
+701  /*************************************************************************/
+702
+703  libname final "C:\Users\am736446\Downloads";
+NOTE: Libref FINAL was successfully assigned as follows:
+      Engine:        V9
+      Physical Name: C:\Users\am736446\Downloads
+704
+705  /*************************************************************************/
+706  /* ODS HTML SETUP                                                       */
+707  /*************************************************************************/
+708
+709  ods _all_ close;
+710
+711  ods html path="C:\Users\am736446\Downloads"
+712                              gpath="C:\Users\am736446\Downloads"
+713  file="Final_Project.html"
+714  style=htmlblue;
+NOTE: Writing HTML Body file: Final_Project.html
+715
+716  ods graphics on;
+717  ods escapechar="^";
+718  options accessibletable;
+719  title;
+720  footnote;
+721
+722  /*************************************************************************/
+723  /* PART 1: RESEARCH QUESTION                                        */
+724  /*************************************************************************/
+725
+726  ods escapechar='^';
+727  ods text = "^{style [fontweight=bold fontsize=14pt] Research Question}";
+728
+729  ods text = "Among patients eligible for breast cancer screening within the healthcare
+729! system (women aged 40-74 years of age), do breast cancer screening rates differ
+729! between rural and urban patients, and is receiving a screening reminder associated
+729! with being up-to-date on breast cancer screening?";
+730
+731  ods text = "^{style [fontweight=bold fontsize=14pt] Hypothesis}";
+732
+733  ods text = "Among patients eligibile for breast cancer screening, breast cancer
+733! screening rates will differ between rural and urban patients. Patients who recieve a
+733! reminder will be more likely to be up-to-date on breast cancer screening than patients
+733!  who do not receive a reminder.";
+734
+735
+736  /*************************************************************************/
+737  /* PART 2: ANALYSIS                                                      */
+738  /*************************************************************************/
+739
+740  ods text = "
+741  ^{style [fontweight=bold fontsize=14pt] Methods}";
+742
+743  ods text = "
+744
+745  Data Preparation and Formats ";
+746
+747
+748
+749
+750
+751  /*************************************************************************/
+752  /* TABLE 1: DESCRIPTIVE ANALYSIS                                        */
+753  /*************************************************************************/
+754  ods graphics on;
+755
+756  /* Create age groups */
+757  data study_pop;
+758              set final.bc;
+759
+760              length age_group $5;
+761
+762              if 40 <= Age <= 49 then age_group = "40-49";
+763              else if 50 <= Age <= 59 then age_group = "50-59";
+764              else if 60 <= Age <= 69 then age_group = "60-69";
+765              else if 70 <= Age <= 74 then age_group = "70-74";
+766  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.STUDY_POP has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+767
+768  ods text ="^{style [fontweight=bold fontsize=12pt] Table 1. Study Population
+768! Characteristics}";
+769  title "Table 1. Study Population Characteristics";
+770
+771  proc tabulate data=study_pop;
+772              class age_group Race_Ethnicity Rural_Urban;
+773
+774              table
+775                              (age_group Race_Ethnicity Rural_Urban),
+776                              N="Count";
+777  run;
+
+NOTE: There were 500 observations read from the data set WORK.STUDY_POP.
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+
+
+778  title;
+779
+780  title1 "Table 2. Factors Associated with Up-To-Date Breast Cancer Screening";
+781
+782  proc freq data=study_pop;
+783              tables
+784                              Rural_Urban*Up_To_Date_Screening
+785               Missed_Screening_Opportunity*Up_To_Date_Screening
+786                              / chisq;
+787  run;
+
+NOTE: There were 500 observations read from the data set WORK.STUDY_POP.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+
+
+788  title1;
+789
+790
+791  /*************************************************************************/
+792  /* GRAPH 1                                                              */
+793  /*************************************************************************/
+794
+795  title1 "Figure 1. Breast Cancer Screening Status by Rural or Urban Residence";
+796
+797  ods graphics on;
+798
+799  title1 "Figure 1. Breast Cancer Screening by Rural or Urban Residence";
+800
+801  proc sgplot data=final.bc;
+802              vbar Rural_Urban /
+803                              group=Up_To_Date_Screening
+804                              groupdisplay=cluster
+805                              datalabel;
+806              xaxis label="Residence";
+807              yaxis label="Number of Patients" grid;
+808  run;
+
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.17 seconds
+      cpu time            0.09 seconds
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+
+809  title1;
+810
+811
+812  /*************************************************************************/
+813  /* GRAPH 2                                                              */
+814  /*************************************************************************/
+815
+816  title1 "Figure 2. Breast Cancer Screening Status by Reminder Status";
+817
+818  proc sgplot data=final.bc;
+819              vbar Reminder_Sent /
+820                              group=Up_To_Date_Screening
+821                              groupdisplay=cluster
+822                              datalabel;
+823              xaxis label="Screening Reminder Sent";
+824              yaxis label="Number of Patients" grid;
+825  run;
+
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.13 seconds
+      cpu time            0.06 seconds
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+
+826  title1;
+827
+828
+829  /*************************************************************************/
+830  /* CRUDE LOGISTIC REGRESSION                                            */
+831  /*************************************************************************/
+832  data one;
+833  title1 "Crude Logistic Regression";
+834
+
+NOTE: The data set WORK.ONE has 1 observations and 0 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+835  data rural_model;
+836              set final.bc;
+837              if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+838              else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+839
+840              if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening2 = 1;
+841              else if Up_To_Date_Screening = "No" then Up_To_Date_Screening2 = 0;
+842  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.RURAL_MODEL has 500 observations and 24 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.03 seconds
+
+
+843
+844  proc freq data=rural_model;
+845              tables Rural_Urban2;
+846              title "Frequency of Rural and Urban Patients";
+847  run;
+
+NOTE: There were 500 observations read from the data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.03 seconds
+
+
+848
+849  proc format;
+850              value rural
+851              0 = "Urban"
+852              1 = "Rural";
+NOTE: Format RURAL is already on the library WORK.FORMATS.
+NOTE: Format RURAL has been output.
+853  run;
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+854
+855  proc freq data=rural_model;
+856              tables Up_To_Date_Screening2;
+857              title "Frequency of Breast Cancer Screening";
+858  run;
+
+NOTE: There were 500 observations read from the data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+859
+860  proc format;
+861              value screening
+862              0 = "No"
+863              1 = "Yes"
+864  run;
+NOTE: Format SCREENING is already on the library WORK.FORMATS.
+NOTE: Format SCREENING has been output.
+865
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+
+866  data one;
+867              set final.bc;
+868              if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+869              else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+870              else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+871              else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+872  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+873
+874  proc freq data=one;
+875              tables Race_Ethnicity2;
+876              title "Frequency of Race and Ethnicity";
+877  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+878
+879  proc format;
+880              value race
+881                              1 = "White"
+882                              2 = "Black"
+883                              3 = "Asian"
+884                              4 = "Hispanic";
+NOTE: Format RACE is already on the library WORK.FORMATS.
+NOTE: Format RACE has been output.
+885  run;
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+
+886
+887  /* Insurance */
+888
+889  data one;
+890              set final.bc;
+891              if Insurance = "Commercial" then Insurance2 = 1;
+892              else if Insurance = "Medicare" then Insurance2 = 2;
+893              else if Insurance = "Medicaid" then Insurance2 = 3;
+894  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+895
+896  proc freq data=one;
+897              tables Insurance2;
+898              title "Frequency of Insurance Type";
+899  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.00 seconds
+
+
+900
+901  proc format;
+902              value insurance
+903              1 = "Commercial"
+904              2 = "Medicare"
+905              3 = "Medicaid"
+906  run;
+NOTE: Format INSURANCE is already on the library WORK.FORMATS.
+NOTE: Format INSURANCE has been output.
+907
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+
+908  data one;
+909              set final.bc;
+910              if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+911              else if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+912              else if Annual_Wellness_Visit2 = .;
+913  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+914
+915  proc freq data=one;
+916              tables Annual_Wellness_Visit2;
+917              title "Frequency of Annual Wellness Visits";
+918  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.03 seconds
+
+
+919
+920  proc format;
+921              value yesno
+922              0 = "No"
+923              1 = "Yes"
+924  run;
+NOTE: Format YESNO is already on the library WORK.FORMATS.
+NOTE: Format YESNO has been output.
+925
+926  /* PCP */
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+927  data one;
+928              set final.bc;
+929              if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+930              else if PCP_Assigned = "No" then PCP_Assigned2 = 0;
+931              else PCP_Assigned2 = .;
+932  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+933
+934  proc freq data=one;
+935              tables PCP_Assigned2;
+936              title "Frequency of Assigned Primary Care Provider";
+937  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+938
+939  title1 "Crude Logistic Regression";
+940
+941  proc logistic data=rural_model descending;
+942              class Rural_Urban2 (ref="0") / param=ref;
+943              model Up_To_Date_Screening2 = Rural_Urban2;
+944              title "Crude Logistic Regression: Rural vs Urban Brease Cancer Screening";
+945  run;
+
+NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening2=1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 500 observations read from the data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.04 seconds
+
+
+946
+947
+948  /*************************************************************************/
+949  /* ADJUSTED LOGISTIC REGRESSION                                         */
+950  /*************************************************************************/
+951
+952  title1 "Adjusted Logistic Regression";
+953
+954  title1 "Adjusted Logistic Regression";
+955  proc logistic data =one descending;
+956              class Rural_Urban2 (ref="0")
+ERROR: Variable RURAL_URBAN2 not found.
+957                              No_Show_History
+958                              Race_Ethnicity2 (ref="1")
+ERROR: Variable RACE_ETHNICITY2 not found.
+959                              Insurance2 (ref="1")
+ERROR: Variable INSURANCE2 not found.
+960                              Annual_Wellness_Visit2 (ref="0")
+ERROR: Variable ANNUAL_WELLNESS_VISIT2 not found.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+NOTE: The SAS System stopped processing this step because of errors.
+961                              PCP_Assigned2 (ref="0") / param=ref;
+962
+963              model Up_To_Date_Screening2 =
+964                              Rural_Urban2
+965                              No_Show_History
+966                              Race_Ethnicity2
+967                              Insurance2
+968                              Annual_Wellness_Visit2
+969                              PCP_Assigned2;
+970
+971              title "Adjusted Logistic Regression: Breast Cancer Screening";
+972  run;
+973
+974
+975  /*************************************************************************/
+976  /* PART 3: EHR DATA VALIDITY                                        */
+977  /*************************************************************************/
+978
+979  ods text = "
+980  ^{style [fontweight=bold fontsize=14pt] EHR Data Validity Assessment}
+981
+982  Data quality is important because the accuracy and completeness of EHR data can affect
+982!  how reliably the dataset reflects the quality of care patients receive. When
+982! reviewing this dataset, some variables are likely to be captured accurately, while
+982! certain information may be incomplete or missing altogether.  Variables like patient
+982! ID, age, insurance, PCP, and clinic are likely to be captured more consistently
+982! because they are commonly collected as part of the registration process.  However,
+982! breast cancer screening information may be captured less consistently. Follow-up care
+982! and missed screening opportunities can also be inaccurate when patients are seen
+982! outside of the organization. These gaps can create measurement bias by underestimating
+982!  screening rates or making disparities appear more significant than they really are.
+982! The dataset only reflects documented care and does not tell the full story of
+982! patient’s care. One of the biggest concerns is imaging performed outside of the
+982! organization. A patient who receives a mammogram outside of the organization may
+982! appear overdue if that screening is not documented in the EHR.  Missing prior
+982! mammograms could make screening rates appear lower than they actually are. This makes
+982! it difficult to measure screening rates accurately. Missing prior images can also
+982! limit comparison with previous mammograms and may contribute to additional imaging,
+982! repeat testing, delayed follow-up, increased costs, and patient safety concerns.
+982! Having complete and accessible imaging records can help reduce duplicate testing,
+982! improve efficiency, and prevent unnecessary costs.
+983
+984  Important breast cancer screening-related information is also missing from the
+984! dataset, including mammogram results and how those results are communicated to
+984! patients. The dataset is also missing the patient's family history, risk status,
+984! symptoms, and reasons for declining screening.  Without this context, it can be
+984! difficult to determine whether a screening gap represents patient preference, clinical
+984!  decision-making, outside care, incomplete documentation, or a true missed
+984! opportunity. The case study demonstrates the ways inaccurate EHR data can impact
+984! reporting and patient care.  The case describes a patient who received a delay in
+984! diagnosis and care due to an abnormal mammogram remaining in a draft report.  The
+984! automated EHR process communicated to the patient and provider that the mammogram was
+984! normal.  This example shows that although EHR data may appear complete, it can still
+984! be missing important clinical information. Overall, the findings provide useful
+984! insight into potential disparities in documented breast cancer screenings but the EHR
+984! may not capture the full picture of up-to-date breast cancer screening rates within
+984! the healthcare system.
+NOTE: The quoted string currently being processed has become more than 2000 characters
+      long.  You might have unbalanced quotation marks.
+985
+986  ";
+987
+988  /*************************************************************************/
+989  /* PART 4: EXECUTIVE RECOMMENDATION                                 */
+990  /*************************************************************************/
+991
+992  ods text = "
+993  ^{style [fontweight=bold fontsize=14pt] Executive Recommendation}
+994  Executive Recommendation: Improving Breast Cancer Screening Performance and Data
+994! Quality
+995  Prepared for: Chief Quality Officer and Quality Improvement Committee
+996  Breast cancer screening remains below organizational targets and varies across patient
+996!  populations, particularly between rural and urban communities. Our analysis
+996! identified an important geographic disparity in breast cancer screening, with urban
+996! patients demonstrating higher screening rates than rural patients. Patients who
+996! received reminders also had higher screening rates, while missed appointments and
+996! screening opportunities were also evident among patients who were not up to date.
+996! These findings align with Sprague et al. (2021), which identifies important challenges
+996!  to effective breast cancer control in rural settings, including geographic distance
+996! and reduced access to healthcare services. Sprague et al. (2021) further emphasizes
+996! that failures in EHR reporting and follow-up can affect patient safety and the
+996! reliability of quality measurement. Our findings must also be interpreted within the
+996! limitations of the EHR-derived data. Mammograms completed outside the health system
+996! may not be captured in the EHR, potentially underestimating screening rates and
+996! affecting the accuracy of quality measures.
+997  Based on our analysis and the evidence presented by Sprague et al. (2021), we
+997! recommend investing in three coordinated interventions: The first recommended
+997! intervention is the expansion of reminder systems and targeted outreach programs,
+997! particularly for rural patients and those with missed screening opportunities. The
+997! second recommended intervention is patient navigation to assist with appointment
+997! coordination and barriers to screening access. The third recommended intervention is
+997! improved health information exchange and screening-tracking processes to strengthen
+997! the completeness and reliability of EHR data. Informatics improvements should
+997! prioritize incorporating external mammography records and monitoring screening
+997! performance across patient populations. Over the next year, leadership should monitor
+997! for an increase in overall screening completion rates, a decrease in rural-urban
+997! screening gap, and an increase in screening completion following reminder
+997! notifications. Organizational investment is warranted because this combined strategy
+997! directly addresses the disparities identified in our analysis while strengthening the
+997! data infrastructure needed to measure improvement and guide future quality
+997! initiatives.
+NOTE: The quoted string currently being processed has become more than 2000 characters
+      long.  You might have unbalanced quotation marks.
+998  ";
+999
+1000  /*************************************************************************/
+1001  /* PART 5: AI EVALUATION
+1001!        */
+1002  /*************************************************************************/
+1003
+1004  ods text = "
+1005  ^{style [fontweight=bold fontsize=14pt] AI Evaluation}
+1006  Microsoft Copilot
+1007  Microsoft Copilot was selected among all members to assist with generating the AI
+1007! Executive Recommendation because it provided an efficient way to synthesize our
+1007! team’s analysis, the required reading, EHR-data quality concerns, and project
+1007! requirements into a concise recommendation appropriate for organizational leadership.
+1007!  Copilot performed well summarizing the key findings from the breast cancer screening
+1007!  analysis, limitations of EHR-derived data, trends relating to rural populations,
+1007! no-show appointments, and appointment reminders. It also highlighted the importance
+1007! of rural disparities, which was consistent with the required Sprague et al.
+1007! literature. However, Copilot was used to support organization and communication
+1007! rather than completely replace our group’s analysis or interpretation of the data.
+1007! The AI-generated response required verification and revision. It originally
+1007! referenced a Harvard EHR case study although I provided the Sprague et al. peer
+1007! reviewed journal in the original prompt. This was due to the project’s instructions
+1007! referencing a Harvard EHR study. Copilot does not have the actual dataset so it was
+1007! not able to determine the magnitude or statistical significance of our findings.
+1007! Overall, Copilot produced a clear, leadership-appropriate framework, but human review
+1007!  was still necessary to ensure the final recommendation accurately reflects our
+1007! analysis and supporting evidence.
+1008
+1009  ";
+1010  /*************************************************************************/
+1011  /* CLOSE ODS                                                            */
+1012  /*************************************************************************/
+1013  ods _all_ close;
+
+1014  title1 "Adjusted Logistic Regression";
+1015  proc logistic data =final.bc descending;
+1016              class Rural_Urban2 (ref="0")
+ERROR: Variable RURAL_URBAN2 not found.
+1017                              No_Show_History
+1018                              Race_Ethnicity2 (ref="1")
+ERROR: Variable RACE_ETHNICITY2 not found.
+1019                              Insurance2 (ref="1")
+ERROR: Variable INSURANCE2 not found.
+1020                              Annual_Wellness_Visit2 (ref="0")
+ERROR: Variable ANNUAL_WELLNESS_VISIT2 not found.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+ERROR: Variable PCP_ASSIGNED2 not found.
+NOTE: The SAS System stopped processing this step because of errors.
+1021                              PCP_Assigned2 (ref="0") / param=ref;
+1022
+1023              model Up_To_Date_Screening2 =
+1024                              Rural_Urban2
+1025                              No_Show_History
+1026                              Race_Ethnicity2
+1027                              Insurance2
+1028                              Annual_Wellness_Visit2
+1029                              PCP_Assigned2;
+1030
+1031              title "Adjusted Logistic Regression: Breast Cancer Screening";
+1032  run;
+
+
+1033  data analysis;
+1034      set final.bc;
+1035
+1036      if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+1037      else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+1038
+1039      if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening 2 = 1
+                                               --------------------
+                                               180
+ERROR 180-322: Statement is not valid or it is used out of proper order.
+
+1040      if Up_To_Date_Screening = "No" then Up_To_Date_Screening 2 = 0;
+1041
+1042      if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+1043      else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+1044      else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+1045      else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+1046
+1047      if Insurance = "Commercial" then Insurance2 = 1;
+1048      else if Insurance = "Medicare" then Insurance2 = 2;
+1049      else if Insurance = "Medicaid" then Insurance2 = 3;
+1050
+1051      if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+1052      if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+1053
+1054      if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+1055      else if PCP_Assigned = "No" then PCP_Assigned2= 0;
+1056  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+WARNING: The data set WORK.ANALYSIS may be incomplete.  When this step was stopped there
+         were 0 observations and 27 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1057  data analysis;
+1058      set final.bc;
+1059
+1060      if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+1061      else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+1062
+1063      if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening 2 = 1
+                                               --------------------
+                                               180
+ERROR 180-322: Statement is not valid or it is used out of proper order.
+
+1064      if Up_To_Date_Screening = "No" then Up_To_Date_Screening 2 = 0;
+1065
+1066      if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+1067      else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+1068      else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+1069      else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+1070
+1071      if Insurance = "Commercial" then Insurance2 = 1;
+1072      else if Insurance = "Medicare" then Insurance2 = 2;
+1073      else if Insurance = "Medicaid" then Insurance2 = 3;
+1074
+1075      if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+1076      if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+1077
+1078      if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+1079      else if PCP_Assigned = "No" then PCP_Assigned2= 0;
+1080  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+WARNING: The data set WORK.ANALYSIS may be incomplete.  When this step was stopped there
+         were 0 observations and 27 variables.
+WARNING: Data set WORK.ANALYSIS was not replaced because this step was stopped.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1081
+1082  data analysis;
+1083      set final.bc;
+1084
+1085      if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+1086      else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+1087
+1088      if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening 2 = 1
+                                               --------------------
+                                               180
+ERROR 180-322: Statement is not valid or it is used out of proper order.
+
+1089      if Up_To_Date_Screening = "No" then Up_To_Date_Screening 2 = 0;
+1090
+1091      if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+1092      else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+1093      else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+1094      else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+1095
+1096      if Insurance = "Commercial" then Insurance2 = 1;
+1097      else if Insurance = "Medicare" then Insurance2 = 2;
+1098      else if Insurance = "Medicaid" then Insurance2 = 3;
+1099
+1100      if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+1101      if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+1102
+1103      if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+1104      else if PCP_Assigned = "No" then PCP_Assigned2= 0;
+1105  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+WARNING: The data set WORK.ANALYSIS may be incomplete.  When this step was stopped there
+         were 0 observations and 27 variables.
+WARNING: Data set WORK.ANALYSIS was not replaced because this step was stopped.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+
+1106
+1107  proc logistics data = analysis descending;
+           ---------
+           1
+WARNING 1-322: Assuming the symbol LOGISTIC was misspelled as logistics.
+1108      class Rural_Urban2 (ref="0")
+1109          No_Show_History
+1110          Race_Ethnicity2 (ref="1")
+1111          Insurance2 (ref="1")
+1112          Annual_Wellness_Visit2 (ref="0")
+1113          PCP_Assigned2 (ref="0")
+1114          / param=ref;
+1115
+1116      model Up_To_Date_Screening2 =
+ERROR: Variable UP_TO_DATE_SCREENING2 not found.
+1117          Rural_Urban2
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+NOTE: The SAS System stopped processing this step because of errors.
+1118          No_Show_History
+1119          Race_Ethnicity2
+1120          Insurance2
+1121          Annual_Wellness_Visit2
+1122          PCP_Assigned2;
+1123  run;
+
+
+1124
+1125  data analysis;
+1126      set final.bc;
+1127
+1128      if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+1129      else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+1130
+1131      if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening 2 = 1
+                                               --------------------
+                                               180
+ERROR 180-322: Statement is not valid or it is used out of proper order.
+
+1132      if Up_To_Date_Screening = "No" then Up_To_Date_Screening 2 = 0;
+1133
+1134      if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+1135      else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+1136      else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+1137      else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+1138
+1139      if Insurance = "Commercial" then Insurance2 = 1;
+1140      else if Insurance = "Medicare" then Insurance2 = 2;
+1141      else if Insurance = "Medicaid" then Insurance2 = 3;
+1142
+1143      if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+1144      if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+1145
+1146      if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+1147      else if PCP_Assigned = "No" then PCP_Assigned2= 0;
+1148  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+WARNING: The data set WORK.ANALYSIS may be incomplete.  When this step was stopped there
+         were 0 observations and 27 variables.
+WARNING: Data set WORK.ANALYSIS was not replaced because this step was stopped.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.03 seconds
+
+
+1149
+1150  proc logistics data = analysis descending;
+           ---------
+           1
+WARNING 1-322: Assuming the symbol LOGISTIC was misspelled as logistics.
+1151      class Rural_Urban2 (ref="0")
+1152          No_Show_History
+1153          Race_Ethnicity2 (ref="1")
+1154          Insurance2 (ref="1")
+1155          Annual_Wellness_Visit2 (ref="0")
+1156          PCP_Assigned2 (ref="0")
+1157          / param=ref;
+1158
+1159      model Up_To_Date_Screening2 =
+ERROR: Variable UP_TO_DATE_SCREENING2 not found.
+1160          Rural_Urban2
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+NOTE: The SAS System stopped processing this step because of errors.
+1161          No_Show_History
+1162          Race_Ethnicity2
+1163          Insurance2
+1164          Annual_Wellness_Visit2
+1165          PCP_Assigned2;
+1166  run;
+
+
+1167
+1168  data analysis;
+1169      set final.bc;
+1170
+1171      if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+1172      else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+1173
+1174      if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening2 = 1
+1175      if Up_To_Date_Screening = "No" then Up_To_Date_Screening2 = 0;
+          --
+          79
+ERROR 79-322: Expecting a ;.
+
+1176
+1177      if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+1178      else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+1179      else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+1180      else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+1181
+1182      if Insurance = "Commercial" then Insurance2 = 1;
+1183      else if Insurance = "Medicare" then Insurance2 = 2;
+1184      else if Insurance = "Medicaid" then Insurance2 = 3;
+1185
+1186      if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+1187      if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+1188
+1189      if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+1190      else if PCP_Assigned = "No" then PCP_Assigned2= 0;
+1191  run;
+
+NOTE: The SAS System stopped processing this step because of errors.
+WARNING: The data set WORK.ANALYSIS may be incomplete.  When this step was stopped there
+         were 0 observations and 28 variables.
+WARNING: Data set WORK.ANALYSIS was not replaced because this step was stopped.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1192
+1193  proc logistics data = analysis descending;
+           ---------
+           1
+WARNING 1-322: Assuming the symbol LOGISTIC was misspelled as logistics.
+1194      class Rural_Urban2 (ref="0")
+1195          No_Show_History
+1196          Race_Ethnicity2 (ref="1")
+1197          Insurance2 (ref="1")
+1198          Annual_Wellness_Visit2 (ref="0")
+1199          PCP_Assigned2 (ref="0")
+1200          / param=ref;
+1201
+1202      model Up_To_Date_Screening2 =
+ERROR: Variable UP_TO_DATE_SCREENING2 not found.
+1203          Rural_Urban2
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+NOTE: The SAS System stopped processing this step because of errors.
+1204          No_Show_History
+1205          Race_Ethnicity2
+1206          Insurance2
+1207          Annual_Wellness_Visit2
+1208          PCP_Assigned2;
+1209  run;
+
+
+1210
+1211  data analysis;
+1212      set final.bc;
+1213
+1214      if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+1215      else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+1216
+1217      if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening2 = 1;
+1218      if Up_To_Date_Screening = "No" then Up_To_Date_Screening2 = 0;
+1219
+1220      if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+1221      else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+1222      else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+1223      else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+1224
+1225      if Insurance = "Commercial" then Insurance2 = 1;
+1226      else if Insurance = "Medicare" then Insurance2 = 2;
+1227      else if Insurance = "Medicaid" then Insurance2 = 3;
+1228
+1229      if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+1230      if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+1231
+1232      if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+1233      else if PCP_Assigned = "No" then PCP_Assigned2= 0;
+1234  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ANALYSIS has 500 observations and 28 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.00 seconds
+
+
+1235
+1236  proc logistics data = analysis descending;
+           ---------
+           1
+WARNING 1-322: Assuming the symbol LOGISTIC was misspelled as logistics.
+1237      class Rural_Urban2 (ref="0")
+1238          No_Show_History
+1239          Race_Ethnicity2 (ref="1")
+1240          Insurance2 (ref="1")
+1241          Annual_Wellness_Visit2 (ref="0")
+1242          PCP_Assigned2 (ref="0")
+1243          / param=ref;
+1244
+1245      model Up_To_Date_Screening2 =
+1246          Rural_Urban2
+1247          No_Show_History
+1248          Race_Ethnicity2
+1249          Insurance2
+1250          Annual_Wellness_Visit2
+1251          PCP_Assigned2;
+1252  run;
+
+WARNING: No output destinations active.
+NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening2=1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 500 observations read from the data set WORK.ANALYSIS.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.06 seconds
+      cpu time            0.06 seconds
+
+
+1253  /*************************************************************************/
+1254  /* HIM 6464C Final Project                                               */
+1255  /* Evidence-Based Quality Improvement Analytics Project                 */
+1256  /*************************************************************************/
+1257
+1258  /* Name(s): Amber Rivera, Adriann Caprice, Catiana Benoit */
+1259  /* Group #: Group 10 */
+1260  /* GitHub URL: https://github.com/amberrivera614/HIM6464-Final-Project-Group-10.git
+1260! */
+1261  /* Research Question:Among patients eligible for breast cancer screening within the
+1261! healthcare system (women aged 40-74 years of age), do breast cancer screening rates
+1261! differ between rural and urban patients, and is receiving a screening reminder
+1261! associated with being up-to-date on breast cancer screening? */
+1262
+1263  /*************************************************************************/
+1264  /* LIBNAME STATEMENT                                                     */
+1265  /*************************************************************************/
+1266
+1267  libname final "C:\Users\am736446\Downloads";
+NOTE: Libref FINAL was successfully assigned as follows:
+      Engine:        V9
+      Physical Name: C:\Users\am736446\Downloads
+1268
+1269  /*************************************************************************/
+1270  /* ODS HTML SETUP                                                       */
+1271  /*************************************************************************/
+1272
+1273  ods _all_ close;
+1274
+1275  ods html path="C:\Users\am736446\Downloads"
+1276                              gpath="C:\Users\am736446\Downloads"
+1277  file="Final_Project.html"
+1278  style=htmlblue;
+NOTE: Writing HTML Body file: Final_Project.html
+1279
+1280  ods graphics on;
+1281  ods escapechar="^";
+1282  options accessibletable;
+1283  title;
+1284  footnote;
+1285
+1286  /*************************************************************************/
+1287  /* PART 1: RESEARCH QUESTION                                        */
+1288  /*************************************************************************/
+1289
+1290  ods escapechar='^';
+1291  ods text = "^{style [fontweight=bold fontsize=14pt] Research Question}";
+1292
+1293  ods text = "Among patients eligible for breast cancer screening within the healthcare
+1293!  system (women aged 40-74 years of age), do breast cancer screening rates differ
+1293! between rural and urban patients, and is receiving a screening reminder associated
+1293! with being up-to-date on breast cancer screening?";
+1294
+1295  ods text = "^{style [fontweight=bold fontsize=14pt] Hypothesis}";
+1296
+1297  ods text = "Among patients eligibile for breast cancer screening, breast cancer
+1297! screening rates will differ between rural and urban patients. Patients who recieve a
+1297! reminder will be more likely to be up-to-date on breast cancer screening than
+1297! patients who do not receive a reminder.";
+1298
+1299
+1300  /*************************************************************************/
+1301  /* PART 2: ANALYSIS                                                      */
+1302  /*************************************************************************/
+1303
+1304  ods text = "
+1305  ^{style [fontweight=bold fontsize=14pt] Methods}";
+1306
+1307  ods text = "
+1308
+1309  Data Preparation and Formats ";
+1310
+1311
+1312
+1313
+1314
+1315  /*************************************************************************/
+1316  /* TABLE 1: DESCRIPTIVE ANALYSIS                                        */
+1317  /*************************************************************************/
+1318  ods graphics on;
+1319
+1320  /* Create age groups */
+1321  data study_pop;
+1322              set final.bc;
+1323
+1324              length age_group $5;
+1325
+1326              if 40 <= Age <= 49 then age_group = "40-49";
+1327              else if 50 <= Age <= 59 then age_group = "50-59";
+1328              else if 60 <= Age <= 69 then age_group = "60-69";
+1329              else if 70 <= Age <= 74 then age_group = "70-74";
+1330  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.STUDY_POP has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1331
+1332  ods text ="^{style [fontweight=bold fontsize=12pt] Table 1. Study Population
+1332! Characteristics}";
+1333  title "Table 1. Study Population Characteristics";
+1334
+1335  proc tabulate data=study_pop;
+1336              class age_group Race_Ethnicity Rural_Urban;
+1337
+1338              table
+1339                              (age_group Race_Ethnicity Rural_Urban),
+1340                              N="Count";
+1341  run;
+
+NOTE: There were 500 observations read from the data set WORK.STUDY_POP.
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.01 seconds
+
+
+1342  title;
+1343
+1344  title1 "Table 2. Factors Associated with Up-To-Date Breast Cancer Screening";
+1345
+1346  proc freq data=study_pop;
+1347              tables
+1348                              Rural_Urban*Up_To_Date_Screening
+1349               Missed_Screening_Opportunity*Up_To_Date_Screening
+1350                              / chisq;
+1351  run;
+
+NOTE: There were 500 observations read from the data set WORK.STUDY_POP.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.03 seconds
+
+
+1352  title1;
+1353
+1354
+1355  /*************************************************************************/
+1356  /* GRAPH 1                                                              */
+1357  /*************************************************************************/
+1358
+1359  title1 "Figure 1. Breast Cancer Screening Status by Rural or Urban Residence";
+1360
+1361  ods graphics on;
+1362
+1363  title1 "Figure 1. Breast Cancer Screening by Rural or Urban Residence";
+1364
+1365  proc sgplot data=final.bc;
+1366              vbar Rural_Urban /
+1367                              group=Up_To_Date_Screening
+1368                              groupdisplay=cluster
+1369                              datalabel;
+1370              xaxis label="Residence";
+1371              yaxis label="Number of Patients" grid;
+1372  run;
+
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.18 seconds
+      cpu time            0.14 seconds
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+
+1373  title1;
+1374
+1375
+1376  /*************************************************************************/
+1377  /* GRAPH 2                                                              */
+1378  /*************************************************************************/
+1379
+1380  title1 "Figure 2. Breast Cancer Screening Status by Reminder Status";
+1381
+1382  proc sgplot data=final.bc;
+1383              vbar Reminder_Sent /
+1384                              group=Up_To_Date_Screening
+1385                              groupdisplay=cluster
+1386                              datalabel;
+1387              xaxis label="Screening Reminder Sent";
+1388              yaxis label="Number of Patients" grid;
+1389  run;
+
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.12 seconds
+      cpu time            0.09 seconds
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+
+1390  title1;
+1391
+1392
+1393  /*************************************************************************/
+1394  /* CRUDE LOGISTIC REGRESSION                                            */
+1395  /*************************************************************************/
+1396  data one;
+1397  title1 "Crude Logistic Regression";
+1398
+
+NOTE: The data set WORK.ONE has 1 observations and 0 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1399  data rural_model;
+1400              set final.bc;
+1401              if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+1402              else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+1403
+1404              if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening2 = 1;
+1405              else if Up_To_Date_Screening = "No" then Up_To_Date_Screening2 = 0;
+1406  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.RURAL_MODEL has 500 observations and 24 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1407
+1408  proc freq data=rural_model;
+1409              tables Rural_Urban2;
+1410              title "Frequency of Rural and Urban Patients";
+1411  run;
+
+NOTE: There were 500 observations read from the data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+1412
+1413  proc format;
+1414              value rural
+1415              0 = "Urban"
+1416              1 = "Rural";
+NOTE: Format RURAL is already on the library WORK.FORMATS.
+NOTE: Format RURAL has been output.
+1417  run;
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+
+1418
+1419  proc freq data=rural_model;
+1420              tables Up_To_Date_Screening2;
+1421              title "Frequency of Breast Cancer Screening";
+1422  run;
+
+NOTE: There were 500 observations read from the data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1423
+1424  proc format;
+1425              value screening
+1426              0 = "No"
+1427              1 = "Yes"
+1428  run;
+NOTE: Format SCREENING is already on the library WORK.FORMATS.
+NOTE: Format SCREENING has been output.
+1429
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+1430  data one;
+1431              set final.bc;
+1432              if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+1433              else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+1434              else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+1435              else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+1436  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1437
+1438  proc freq data=one;
+1439              tables Race_Ethnicity2;
+1440              title "Frequency of Race and Ethnicity";
+1441  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+1442
+1443  proc format;
+1444              value race
+1445                              1 = "White"
+1446                              2 = "Black"
+1447                              3 = "Asian"
+1448                              4 = "Hispanic";
+NOTE: Format RACE is already on the library WORK.FORMATS.
+NOTE: Format RACE has been output.
+1449  run;
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+1450
+1451  /* Insurance */
+1452
+1453  data one;
+1454              set final.bc;
+1455              if Insurance = "Commercial" then Insurance2 = 1;
+1456              else if Insurance = "Medicare" then Insurance2 = 2;
+1457              else if Insurance = "Medicaid" then Insurance2 = 3;
+1458  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+1459
+1460  proc freq data=one;
+1461              tables Insurance2;
+1462              title "Frequency of Insurance Type";
+1463  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+1464
+1465  proc format;
+1466              value insurance
+1467              1 = "Commercial"
+1468              2 = "Medicare"
+1469              3 = "Medicaid"
+1470  run;
+NOTE: Format INSURANCE is already on the library WORK.FORMATS.
+NOTE: Format INSURANCE has been output.
+1471
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+1472  data one;
+1473              set final.bc;
+1474              if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+1475              else if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+1476              else if Annual_Wellness_Visit2 = .;
+1477  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1478
+1479  proc freq data=one;
+1480              tables Annual_Wellness_Visit2;
+1481              title "Frequency of Annual Wellness Visits";
+1482  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.00 seconds
+
+
+1483
+1484  proc format;
+1485              value yesno
+1486              0 = "No"
+1487              1 = "Yes"
+1488  run;
+NOTE: Format YESNO is already on the library WORK.FORMATS.
+NOTE: Format YESNO has been output.
+1489
+1490  /* PCP */
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+
+1491  data one;
+1492              set final.bc;
+1493              if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+1494              else if PCP_Assigned = "No" then PCP_Assigned2 = 0;
+1495              else PCP_Assigned2 = .;
+1496  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+1497
+1498  proc freq data=one;
+1499              tables PCP_Assigned2;
+1500              title "Frequency of Assigned Primary Care Provider";
+1501  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+1502
+1503  title1 "Crude Logistic Regression";
+1504
+1505  proc logistic data=rural_model descending;
+1506              class Rural_Urban2 (ref="0") / param=ref;
+1507              model Up_To_Date_Screening2 = Rural_Urban2;
+1508              title "Crude Logistic Regression: Rural vs Urban Brease Cancer Screening"
+1508! ;
+1509  run;
+
+NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening2=1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 500 observations read from the data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+
+
+1510
+1511
+1512  /*************************************************************************/
+1513  /* ADJUSTED LOGISTIC REGRESSION                                         */
+1514  /*************************************************************************/
+1515
+1516  title1 "Adjusted Logistic Regression";
+1517
+1518  title1 "Adjusted Logistic Regression";
+1519  proc logistic data =final.bc descending;
+1520              class Rural_Urban2 (ref="0")
+ERROR: Variable RURAL_URBAN2 not found.
+1521                              No_Show_History
+1522                              Race_Ethnicity2 (ref="1")
+ERROR: Variable RACE_ETHNICITY2 not found.
+1523                              Insurance2 (ref="1")
+ERROR: Variable INSURANCE2 not found.
+1524                              Annual_Wellness_Visit2 (ref="0")
+ERROR: Variable ANNUAL_WELLNESS_VISIT2 not found.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+ERROR: Variable PCP_ASSIGNED2 not found.
+NOTE: The SAS System stopped processing this step because of errors.
+1525                              PCP_Assigned2 (ref="0") / param=ref;
+1526
+1527              model Up_To_Date_Screening2 =
+1528                              Rural_Urban2
+1529                              No_Show_History
+1530                              Race_Ethnicity2
+1531                              Insurance2
+1532                              Annual_Wellness_Visit2
+1533                              PCP_Assigned2;
+1534
+1535              title "Adjusted Logistic Regression: Breast Cancer Screening";
+1536  run;
+1537
+1538
+
+
+1539  data analysis;
+1540      set final.bc;
+1541
+1542      if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+1543      else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+1544
+1545      if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening2 = 1;
+1546      if Up_To_Date_Screening = "No" then Up_To_Date_Screening2 = 0;
+1547
+1548      if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+1549      else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+1550      else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+1551      else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+1552
+1553      if Insurance = "Commercial" then Insurance2 = 1;
+1554      else if Insurance = "Medicare" then Insurance2 = 2;
+1555      else if Insurance = "Medicaid" then Insurance2 = 3;
+1556
+1557      if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+1558      if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+1559
+1560      if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+1561      else if PCP_Assigned = "No" then PCP_Assigned2= 0;
+1562  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ANALYSIS has 500 observations and 28 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1563
+1564  proc logistics data = analysis descending;
+           ---------
+           1
+WARNING 1-322: Assuming the symbol LOGISTIC was misspelled as logistics.
+1565      class Rural_Urban2 (ref="0")
+1566          No_Show_History
+1567          Race_Ethnicity2 (ref="1")
+1568          Insurance2 (ref="1")
+1569          Annual_Wellness_Visit2 (ref="0")
+1570          PCP_Assigned2 (ref="0")
+1571          / param=ref;
+1572
+1573      model Up_To_Date_Screening2 =
+1574          Rural_Urban2
+1575          No_Show_History
+1576          Race_Ethnicity2
+1577          Insurance2
+1578          Annual_Wellness_Visit2
+1579          PCP_Assigned2;
+1580  run;
+
+NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening2=1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 500 observations read from the data set WORK.ANALYSIS.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.06 seconds
+
+
+1581
+1582
+1583
+1584  /*************************************************************************/
+1585  /* PART 3: EHR DATA VALIDITY                                        */
+1586  /*************************************************************************/
+1587
+1588  ods text = "
+1589  ^{style [fontweight=bold fontsize=14pt] EHR Data Validity Assessment}
+1590
+1591  Data quality is important because the accuracy and completeness of EHR data can
+1591! affect how reliably the dataset reflects the quality of care patients receive. When
+1591! reviewing this dataset, some variables are likely to be captured accurately, while
+1591! certain information may be incomplete or missing altogether.  Variables like patient
+1591! ID, age, insurance, PCP, and clinic are likely to be captured more consistently
+1591! because they are commonly collected as part of the registration process.  However,
+1591! breast cancer screening information may be captured less consistently. Follow-up care
+1591!  and missed screening opportunities can also be inaccurate when patients are seen
+1591! outside of the organization. These gaps can create measurement bias by
+1591! underestimating screening rates or making disparities appear more significant than
+1591! they really are.  The dataset only reflects documented care and does not tell the
+1591! full story of patient’s care. One of the biggest concerns is imaging performed
+1591! outside of the organization. A patient who receives a mammogram outside of the
+1591! organization may appear overdue if that screening is not documented in the EHR.
+1591! Missing prior mammograms could make screening rates appear lower than they actually
+1591! are. This makes it difficult to measure screening rates accurately. Missing prior
+1591! images can also limit comparison with previous mammograms and may contribute to
+1591! additional imaging, repeat testing, delayed follow-up, increased costs, and patient
+1591! safety concerns. Having complete and accessible imaging records can help reduce
+1591! duplicate testing, improve efficiency, and prevent unnecessary costs.
+1592
+1593  Important breast cancer screening-related information is also missing from the
+1593! dataset, including mammogram results and how those results are communicated to
+1593! patients. The dataset is also missing the patient's family history, risk status,
+1593! symptoms, and reasons for declining screening.  Without this context, it can be
+1593! difficult to determine whether a screening gap represents patient preference,
+1593! clinical decision-making, outside care, incomplete documentation, or a true missed
+1593! opportunity. The case study demonstrates the ways inaccurate EHR data can impact
+1593! reporting and patient care.  The case describes a patient who received a delay in
+1593! diagnosis and care due to an abnormal mammogram remaining in a draft report.  The
+1593! automated EHR process communicated to the patient and provider that the mammogram was
+1593!  normal.  This example shows that although EHR data may appear complete, it can still
+1593!  be missing important clinical information. Overall, the findings provide useful
+1593! insight into potential disparities in documented breast cancer screenings but the EHR
+1593!  may not capture the full picture of up-to-date breast cancer screening rates within
+1593! the healthcare system.
+NOTE: The quoted string currently being processed has become more than 2000 characters
+      long.  You might have unbalanced quotation marks.
+1594
+1595  ";
+1596
+1597  /*************************************************************************/
+1598  /* PART 4: EXECUTIVE RECOMMENDATION                                 */
+1599  /*************************************************************************/
+1600
+1601  ods text = "
+1602  ^{style [fontweight=bold fontsize=14pt] Executive Recommendation}
+1603  Executive Recommendation: Improving Breast Cancer Screening Performance and Data
+1603! Quality
+1604  Prepared for: Chief Quality Officer and Quality Improvement Committee
+1605  Breast cancer screening remains below organizational targets and varies across
+1605! patient populations, particularly between rural and urban communities. Our analysis
+1605! identified an important geographic disparity in breast cancer screening, with urban
+1605! patients demonstrating higher screening rates than rural patients. Patients who
+1605! received reminders also had higher screening rates, while missed appointments and
+1605! screening opportunities were also evident among patients who were not up to date.
+1605! These findings align with Sprague et al. (2021), which identifies important
+1605! challenges to effective breast cancer control in rural settings, including geographic
+1605!  distance and reduced access to healthcare services. Sprague et al. (2021) further
+1605! emphasizes that failures in EHR reporting and follow-up can affect patient safety and
+1605!  the reliability of quality measurement. Our findings must also be interpreted within
+1605!  the limitations of the EHR-derived data. Mammograms completed outside the health
+1605! system may not be captured in the EHR, potentially underestimating screening rates
+1605! and affecting the accuracy of quality measures.
+1606  Based on our analysis and the evidence presented by Sprague et al. (2021), we
+1606! recommend investing in three coordinated interventions: The first recommended
+1606! intervention is the expansion of reminder systems and targeted outreach programs,
+1606! particularly for rural patients and those with missed screening opportunities. The
+1606! second recommended intervention is patient navigation to assist with appointment
+1606! coordination and barriers to screening access. The third recommended intervention is
+1606! improved health information exchange and screening-tracking processes to strengthen
+1606! the completeness and reliability of EHR data. Informatics improvements should
+1606! prioritize incorporating external mammography records and monitoring screening
+1606! performance across patient populations. Over the next year, leadership should monitor
+1606!  for an increase in overall screening completion rates, a decrease in rural-urban
+1606! screening gap, and an increase in screening completion following reminder
+1606! notifications. Organizational investment is warranted because this combined strategy
+1606! directly addresses the disparities identified in our analysis while strengthening the
+1606!  data infrastructure needed to measure improvement and guide future quality
+1606! initiatives.
+NOTE: The quoted string currently being processed has become more than 2000 characters
+      long.  You might have unbalanced quotation marks.
+1607  ";
+1608
+1609  /*************************************************************************/
+1610  /* PART 5: AI EVALUATION
+1610!        */
+1611  /*************************************************************************/
+1612
+1613  ods text = "
+1614  ^{style [fontweight=bold fontsize=14pt] AI Evaluation}
+1615  Microsoft Copilot
+1616  Microsoft Copilot was selected among all members to assist with generating the AI
+1616! Executive Recommendation because it provided an efficient way to synthesize our
+1616! team’s analysis, the required reading, EHR-data quality concerns, and project
+1616! requirements into a concise recommendation appropriate for organizational leadership.
+1616!  Copilot performed well summarizing the key findings from the breast cancer screening
+1616!  analysis, limitations of EHR-derived data, trends relating to rural populations,
+1616! no-show appointments, and appointment reminders. It also highlighted the importance
+1616! of rural disparities, which was consistent with the required Sprague et al.
+1616! literature. However, Copilot was used to support organization and communication
+1616! rather than completely replace our group’s analysis or interpretation of the data.
+1616! The AI-generated response required verification and revision. It originally
+1616! referenced a Harvard EHR case study although I provided the Sprague et al. peer
+1616! reviewed journal in the original prompt. This was due to the project’s instructions
+1616! referencing a Harvard EHR study. Copilot does not have the actual dataset so it was
+1616! not able to determine the magnitude or statistical significance of our findings.
+1616! Overall, Copilot produced a clear, leadership-appropriate framework, but human review
+1616!  was still necessary to ensure the final recommendation accurately reflects our
+1616! analysis and supporting evidence.
+1617
+1618  ";
+1619  /*************************************************************************/
+1620  /* CLOSE ODS                                                            */
+1621  /*************************************************************************/
+1622  ods _all_ close;
+1623  /*************************************************************************/
+1624  /* HIM 6464C Final Project                                               */
+1625  /* Evidence-Based Quality Improvement Analytics Project                 */
+1626  /*************************************************************************/
+1627
+1628  /* Name(s): Amber Rivera, Adriann Caprice, Catiana Benoit */
+1629  /* Group #: Group 10 */
+1630  /* GitHub URL: https://github.com/amberrivera614/HIM6464-Final-Project-Group-10.git
+1630! */
+1631  /* Research Question:Among patients eligible for breast cancer screening within the
+1631! healthcare system (women aged 40-74 years of age), do breast cancer screening rates
+1631! differ between rural and urban patients, and is receiving a screening reminder
+1631! associated with being up-to-date on breast cancer screening? */
+1632
+1633  /*************************************************************************/
+1634  /* LIBNAME STATEMENT                                                     */
+1635  /*************************************************************************/
+1636
+1637  libname final "C:\Users\am736446\Downloads";
+NOTE: Libref FINAL was successfully assigned as follows:
+      Engine:        V9
+      Physical Name: C:\Users\am736446\Downloads
+1638
+1639  /*************************************************************************/
+1640  /* ODS HTML SETUP                                                       */
+1641  /*************************************************************************/
+1642
+1643  ods _all_ close;
+1644
+1645  ods html path="C:\Users\am736446\Downloads"
+1646                              gpath="C:\Users\am736446\Downloads"
+1647  file="Final_Project.html"
+1648  style=htmlblue;
+NOTE: Writing HTML Body file: Final_Project.html
+1649
+1650  ods graphics on;
+1651  ods escapechar="^";
+1652  options accessibletable;
+1653  title;
+1654  footnote;
+1655
+1656  /*************************************************************************/
+1657  /* PART 1: RESEARCH QUESTION                                        */
+1658  /*************************************************************************/
+1659
+1660  ods escapechar='^';
+1661  ods text = "^{style [fontweight=bold fontsize=14pt] Research Question}";
+1662
+1663  ods text = "Among patients eligible for breast cancer screening within the healthcare
+1663!  system (women aged 40-74 years of age), do breast cancer screening rates differ
+1663! between rural and urban patients, and is receiving a screening reminder associated
+1663! with being up-to-date on breast cancer screening?";
+1664
+1665  ods text = "^{style [fontweight=bold fontsize=14pt] Hypothesis}";
+1666
+1667  ods text = "Among patients eligibile for breast cancer screening, breast cancer
+1667! screening rates will differ between rural and urban patients. Patients who recieve a
+1667! reminder will be more likely to be up-to-date on breast cancer screening than
+1667! patients who do not receive a reminder.";
+1668
+1669
+1670  /*************************************************************************/
+1671  /* PART 2: ANALYSIS                                                      */
+1672  /*************************************************************************/
+1673
+1674  ods text = "
+1675  ^{style [fontweight=bold fontsize=14pt] Methods}";
+1676
+1677  ods text = "
+1678
+1679  Data Preparation and Formats ";
+1680
+1681
+1682
+1683
+1684
+1685  /*************************************************************************/
+1686  /* TABLE 1: DESCRIPTIVE ANALYSIS                                        */
+1687  /*************************************************************************/
+1688  ods graphics on;
+1689
+1690  /* Create age groups */
+1691  data study_pop;
+1692              set final.bc;
+1693
+1694              length age_group $5;
+1695
+1696              if 40 <= Age <= 49 then age_group = "40-49";
+1697              else if 50 <= Age <= 59 then age_group = "50-59";
+1698              else if 60 <= Age <= 69 then age_group = "60-69";
+1699              else if 70 <= Age <= 74 then age_group = "70-74";
+1700  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.STUDY_POP has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1701
+1702  ods text ="^{style [fontweight=bold fontsize=12pt] Table 1. Study Population
+1702! Characteristics}";
+1703  title "Table 1. Study Population Characteristics";
+1704
+1705  proc tabulate data=study_pop;
+1706              class age_group Race_Ethnicity Rural_Urban;
+1707
+1708              table
+1709                              (age_group Race_Ethnicity Rural_Urban),
+1710                              N="Count";
+1711  run;
+
+NOTE: There were 500 observations read from the data set WORK.STUDY_POP.
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.03 seconds
+
+
+1712  title;
+1713
+1714  title1 "Table 2. Factors Associated with Up-To-Date Breast Cancer Screening";
+1715
+1716  proc freq data=study_pop;
+1717              tables
+1718                              Rural_Urban*Up_To_Date_Screening
+1719               Missed_Screening_Opportunity*Up_To_Date_Screening
+1720                              / chisq;
+1721  run;
+
+NOTE: There were 500 observations read from the data set WORK.STUDY_POP.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.03 seconds
+
+
+1722  title1;
+1723
+1724
+1725  /*************************************************************************/
+1726  /* GRAPH 1                                                              */
+1727  /*************************************************************************/
+1728
+1729  title1 "Figure 1. Breast Cancer Screening Status by Rural or Urban Residence";
+1730
+1731  ods graphics on;
+1732
+1733  title1 "Figure 1. Breast Cancer Screening by Rural or Urban Residence";
+1734
+1735  proc sgplot data=final.bc;
+1736              vbar Rural_Urban /
+1737                              group=Up_To_Date_Screening
+1738                              groupdisplay=cluster
+1739                              datalabel;
+1740              xaxis label="Residence";
+1741              yaxis label="Number of Patients" grid;
+1742  run;
+
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.17 seconds
+      cpu time            0.07 seconds
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+
+1743  title1;
+1744
+1745
+1746  /*************************************************************************/
+1747  /* GRAPH 2                                                              */
+1748  /*************************************************************************/
+1749
+1750  title1 "Figure 2. Breast Cancer Screening Status by Reminder Status";
+1751
+1752  proc sgplot data=final.bc;
+1753              vbar Reminder_Sent /
+1754                              group=Up_To_Date_Screening
+1755                              groupdisplay=cluster
+1756                              datalabel;
+1757              xaxis label="Screening Reminder Sent";
+1758              yaxis label="Number of Patients" grid;
+1759  run;
+
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.12 seconds
+      cpu time            0.07 seconds
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+
+1760  title1;
+1761
+1762
+1763  /*************************************************************************/
+1764  /* CRUDE LOGISTIC REGRESSION                                            */
+1765  /*************************************************************************/
+1766  data one;
+1767  title1 "Crude Logistic Regression";
+1768
+
+NOTE: The data set WORK.ONE has 1 observations and 0 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1769  data rural_model;
+1770              set final.bc;
+1771              if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+1772              else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+1773
+1774              if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening2 = 1;
+1775              else if Up_To_Date_Screening = "No" then Up_To_Date_Screening2 = 0;
+1776  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.RURAL_MODEL has 500 observations and 24 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1777
+1778  proc freq data=rural_model;
+1779              tables Rural_Urban2;
+1780              title "Frequency of Rural and Urban Patients";
+1781  run;
+
+NOTE: There were 500 observations read from the data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+1782
+1783  proc format;
+1784              value rural
+1785              0 = "Urban"
+1786              1 = "Rural";
+NOTE: Format RURAL is already on the library WORK.FORMATS.
+NOTE: Format RURAL has been output.
+1787  run;
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+1788
+1789  proc freq data=rural_model;
+1790              tables Up_To_Date_Screening2;
+1791              title "Frequency of Breast Cancer Screening";
+1792  run;
+
+NOTE: There were 500 observations read from the data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+1793
+1794  proc format;
+1795              value screening
+1796              0 = "No"
+1797              1 = "Yes"
+1798  run;
+NOTE: Format SCREENING is already on the library WORK.FORMATS.
+NOTE: Format SCREENING has been output.
+1799
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+1800  data one;
+1801              set final.bc;
+1802              if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+1803              else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+1804              else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+1805              else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+1806  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1807
+1808  proc freq data=one;
+1809              tables Race_Ethnicity2;
+1810              title "Frequency of Race and Ethnicity";
+1811  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+1812
+1813  proc format;
+1814              value race
+1815                              1 = "White"
+1816                              2 = "Black"
+1817                              3 = "Asian"
+1818                              4 = "Hispanic";
+NOTE: Format RACE is already on the library WORK.FORMATS.
+NOTE: Format RACE has been output.
+1819  run;
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+
+1820
+1821  /* Insurance */
+1822
+1823  data one;
+1824              set final.bc;
+1825              if Insurance = "Commercial" then Insurance2 = 1;
+1826              else if Insurance = "Medicare" then Insurance2 = 2;
+1827              else if Insurance = "Medicaid" then Insurance2 = 3;
+1828  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1829
+1830  proc freq data=one;
+1831              tables Insurance2;
+1832              title "Frequency of Insurance Type";
+1833  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.00 seconds
+
+
+1834
+1835  proc format;
+1836              value insurance
+1837              1 = "Commercial"
+1838              2 = "Medicare"
+1839              3 = "Medicaid"
+1840  run;
+NOTE: Format INSURANCE is already on the library WORK.FORMATS.
+NOTE: Format INSURANCE has been output.
+1841
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+
+1842  data one;
+1843              set final.bc;
+1844              if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+1845              else if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+1846              else if Annual_Wellness_Visit2 = .;
+1847  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1848
+1849  proc freq data=one;
+1850              tables Annual_Wellness_Visit2;
+1851              title "Frequency of Annual Wellness Visits";
+1852  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.03 seconds
+
+
+1853
+1854  proc format;
+1855              value yesno
+1856              0 = "No"
+1857              1 = "Yes"
+1858  run;
+NOTE: Format YESNO is already on the library WORK.FORMATS.
+NOTE: Format YESNO has been output.
+1859
+1860  /* PCP */
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+
+
+1861  data one;
+1862              set final.bc;
+1863              if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+1864              else if PCP_Assigned = "No" then PCP_Assigned2 = 0;
+1865              else PCP_Assigned2 = .;
+1866  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ONE has 500 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+1867
+1868  proc freq data=one;
+1869              tables PCP_Assigned2;
+1870              title "Frequency of Assigned Primary Care Provider";
+1871  run;
+
+NOTE: There were 500 observations read from the data set WORK.ONE.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.03 seconds
+
+
+1872
+1873  title1 "Crude Logistic Regression";
+1874
+1875  proc logistic data=rural_model descending;
+1876              class Rural_Urban2 (ref="0") / param=ref;
+1877              model Up_To_Date_Screening2 = Rural_Urban2;
+1878              title "Crude Logistic Regression: Rural vs Urban Brease Cancer Screening"
+1878! ;
+1879  run;
+
+NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening2=1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 500 observations read from the data set WORK.RURAL_MODEL.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.03 seconds
+
+
+1880
+1881
+1882  /*************************************************************************/
+1883  /* ADJUSTED LOGISTIC REGRESSION                                         */
+1884  /*************************************************************************/
+1885
+1886  title1 "Adjusted Logistic Regression";
+1887
+1888  title1 "Adjusted Logistic Regression";
+1889  proc logistic data =final.bc descending;
+1890              class Rural_Urban2 (ref="0")
+ERROR: Variable RURAL_URBAN2 not found.
+1891                              No_Show_History
+1892                              Race_Ethnicity2 (ref="1")
+ERROR: Variable RACE_ETHNICITY2 not found.
+1893                              Insurance2 (ref="1")
+ERROR: Variable INSURANCE2 not found.
+1894                              Annual_Wellness_Visit2 (ref="0")
+ERROR: Variable ANNUAL_WELLNESS_VISIT2 not found.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+
+ERROR: Variable PCP_ASSIGNED2 not found.
+NOTE: The SAS System stopped processing this step because of errors.
+1895                              PCP_Assigned2 (ref="0") / param=ref;
+1896
+1897              model Up_To_Date_Screening2 =
+1898                              Rural_Urban2
+1899                              No_Show_History
+1900                              Race_Ethnicity2
+1901                              Insurance2
+1902                              Annual_Wellness_Visit2
+1903                              PCP_Assigned2;
+1904
+1905              title "Adjusted Logistic Regression: Breast Cancer Screening";
+1906  run;
+1907
+1908
+
+
+1909  data analysis;
+1910      set final.bc;
+1911
+1912      if Rural_Urban = "Rural" then Rural_Urban2 = 1;
+1913      else if Rural_Urban = "Urban" then Rural_Urban2 = 0;
+1914
+1915      if Up_To_Date_Screening = "Yes" then Up_To_Date_Screening2 = 1;
+1916      if Up_To_Date_Screening = "No" then Up_To_Date_Screening2 = 0;
+1917
+1918      if Race_Ethnicity = "White" then Race_Ethnicity2 = 1;
+1919      else if Race_Ethnicity = "Black" then Race_Ethnicity2 = 2;
+1920      else if Race_Ethnicity = "Asian" then Race_Ethnicity2 = 3;
+1921      else if Race_Ethnicity = "Hispanic" then Race_Ethnicity2 = 4;
+1922
+1923      if Insurance = "Commercial" then Insurance2 = 1;
+1924      else if Insurance = "Medicare" then Insurance2 = 2;
+1925      else if Insurance = "Medicaid" then Insurance2 = 3;
+1926
+1927      if Annual_Wellness_Visit = "Yes" then Annual_Wellness_Visit2 = 1;
+1928      if Annual_Wellness_Visit = "No" then Annual_Wellness_Visit2 = 0;
+1929
+1930      if PCP_Assigned = "Yes" then PCP_Assigned2 = 1;
+1931      else if PCP_Assigned = "No" then PCP_Assigned2= 0;
+1932  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.ANALYSIS has 500 observations and 28 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.03 seconds
+
+
+1933
+1934  proc logistic data = analysis descending;
+1935      class Rural_Urban2 (ref="0")
+1936          No_Show_History
+1937          Race_Ethnicity2 (ref="1")
+1938          Insurance2 (ref="1")
+1939          Annual_Wellness_Visit2 (ref="0")
+1940          PCP_Assigned2 (ref="0")
+1941          / param=ref;
+1942
+1943      model Up_To_Date_Screening2 =
+1944          Rural_Urban2
+1945          No_Show_History
+1946          Race_Ethnicity2
+1947          Insurance2
+1948          Annual_Wellness_Visit2
+1949          PCP_Assigned2;
+1950  run;
+
+NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening2=1.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 500 observations read from the data set WORK.ANALYSIS.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+
+
+1951
+1952
+1953
+1954  /*************************************************************************/
+1955  /* PART 3: EHR DATA VALIDITY                                        */
+1956  /*************************************************************************/
+1957
+1958  ods text = "
+1959  ^{style [fontweight=bold fontsize=14pt] EHR Data Validity Assessment}
+1960
+1961  Data quality is important because the accuracy and completeness of EHR data can
+1961! affect how reliably the dataset reflects the quality of care patients receive. When
+1961! reviewing this dataset, some variables are likely to be captured accurately, while
+1961! certain information may be incomplete or missing altogether.  Variables like patient
+1961! ID, age, insurance, PCP, and clinic are likely to be captured more consistently
+1961! because they are commonly collected as part of the registration process.  However,
+1961! breast cancer screening information may be captured less consistently. Follow-up care
+1961!  and missed screening opportunities can also be inaccurate when patients are seen
+1961! outside of the organization. These gaps can create measurement bias by
+1961! underestimating screening rates or making disparities appear more significant than
+1961! they really are.  The dataset only reflects documented care and does not tell the
+1961! full story of patient’s care. One of the biggest concerns is imaging performed
+1961! outside of the organization. A patient who receives a mammogram outside of the
+1961! organization may appear overdue if that screening is not documented in the EHR.
+1961! Missing prior mammograms could make screening rates appear lower than they actually
+1961! are. This makes it difficult to measure screening rates accurately. Missing prior
+1961! images can also limit comparison with previous mammograms and may contribute to
+1961! additional imaging, repeat testing, delayed follow-up, increased costs, and patient
+1961! safety concerns. Having complete and accessible imaging records can help reduce
+1961! duplicate testing, improve efficiency, and prevent unnecessary costs.
+1962
+1963  Important breast cancer screening-related information is also missing from the
+1963! dataset, including mammogram results and how those results are communicated to
+1963! patients. The dataset is also missing the patient's family history, risk status,
+1963! symptoms, and reasons for declining screening.  Without this context, it can be
+1963! difficult to determine whether a screening gap represents patient preference,
+1963! clinical decision-making, outside care, incomplete documentation, or a true missed
+1963! opportunity. The case study demonstrates the ways inaccurate EHR data can impact
+1963! reporting and patient care.  The case describes a patient who received a delay in
+1963! diagnosis and care due to an abnormal mammogram remaining in a draft report.  The
+1963! automated EHR process communicated to the patient and provider that the mammogram was
+1963!  normal.  This example shows that although EHR data may appear complete, it can still
+1963!  be missing important clinical information. Overall, the findings provide useful
+1963! insight into potential disparities in documented breast cancer screenings but the EHR
+1963!  may not capture the full picture of up-to-date breast cancer screening rates within
+1963! the healthcare system.
+NOTE: The quoted string currently being processed has become more than 2000 characters
+      long.  You might have unbalanced quotation marks.
+1964
+1965  ";
+1966
+1967  /*************************************************************************/
+1968  /* PART 4: EXECUTIVE RECOMMENDATION                                 */
+1969  /*************************************************************************/
+1970
+1971  ods text = "
+1972  ^{style [fontweight=bold fontsize=14pt] Executive Recommendation}
+1973  Executive Recommendation: Improving Breast Cancer Screening Performance and Data
+1973! Quality
+1974  Prepared for: Chief Quality Officer and Quality Improvement Committee
+1975  Breast cancer screening remains below organizational targets and varies across
+1975! patient populations, particularly between rural and urban communities. Our analysis
+1975! identified an important geographic disparity in breast cancer screening, with urban
+1975! patients demonstrating higher screening rates than rural patients. Patients who
+1975! received reminders also had higher screening rates, while missed appointments and
+1975! screening opportunities were also evident among patients who were not up to date.
+1975! These findings align with Sprague et al. (2021), which identifies important
+1975! challenges to effective breast cancer control in rural settings, including geographic
+1975!  distance and reduced access to healthcare services. Sprague et al. (2021) further
+1975! emphasizes that failures in EHR reporting and follow-up can affect patient safety and
+1975!  the reliability of quality measurement. Our findings must also be interpreted within
+1975!  the limitations of the EHR-derived data. Mammograms completed outside the health
+1975! system may not be captured in the EHR, potentially underestimating screening rates
+1975! and affecting the accuracy of quality measures.
+1976  Based on our analysis and the evidence presented by Sprague et al. (2021), we
+1976! recommend investing in three coordinated interventions: The first recommended
+1976! intervention is the expansion of reminder systems and targeted outreach programs,
+1976! particularly for rural patients and those with missed screening opportunities. The
+1976! second recommended intervention is patient navigation to assist with appointment
+1976! coordination and barriers to screening access. The third recommended intervention is
+1976! improved health information exchange and screening-tracking processes to strengthen
+1976! the completeness and reliability of EHR data. Informatics improvements should
+1976! prioritize incorporating external mammography records and monitoring screening
+1976! performance across patient populations. Over the next year, leadership should monitor
+1976!  for an increase in overall screening completion rates, a decrease in rural-urban
+1976! screening gap, and an increase in screening completion following reminder
+1976! notifications. Organizational investment is warranted because this combined strategy
+1976! directly addresses the disparities identified in our analysis while strengthening the
+1976!  data infrastructure needed to measure improvement and guide future quality
+1976! initiatives.
+NOTE: The quoted string currently being processed has become more than 2000 characters
+      long.  You might have unbalanced quotation marks.
+1977  ";
+1978
+1979  /*************************************************************************/
+1980  /* PART 5: AI EVALUATION
+1980!        */
+1981  /*************************************************************************/
+1982
+1983  ods text = "
+1984  ^{style [fontweight=bold fontsize=14pt] AI Evaluation}
+1985  Microsoft Copilot
+1986  Microsoft Copilot was selected among all members to assist with generating the AI
+1986! Executive Recommendation because it provided an efficient way to synthesize our
+1986! team’s analysis, the required reading, EHR-data quality concerns, and project
+1986! requirements into a concise recommendation appropriate for organizational leadership.
+1986!  Copilot performed well summarizing the key findings from the breast cancer screening
+1986!  analysis, limitations of EHR-derived data, trends relating to rural populations,
+1986! no-show appointments, and appointment reminders. It also highlighted the importance
+1986! of rural disparities, which was consistent with the required Sprague et al.
+1986! literature. However, Copilot was used to support organization and communication
+1986! rather than completely replace our group’s analysis or interpretation of the data.
+1986! The AI-generated response required verification and revision. It originally
+1986! referenced a Harvard EHR case study although I provided the Sprague et al. peer
+1986! reviewed journal in the original prompt. This was due to the project’s instructions
+1986! referencing a Harvard EHR study. Copilot does not have the actual dataset so it was
+1986! not able to determine the magnitude or statistical significance of our findings.
+1986! Overall, Copilot produced a clear, leadership-appropriate framework, but human review
+1986!  was still necessary to ensure the final recommendation accurately reflects our
+1986! analysis and supporting evidence.
+1987
+1988  ";
+1989  /*************************************************************************/
+1990  /* CLOSE ODS                                                            */
+1991  /*************************************************************************/
+1992  ods _all_ close;
